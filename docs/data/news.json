@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-27T19:25:42+00:00",
+  "updated": "2026-11-30T23:18:40+00:00",
   "news": {
     "RELIANCE.NS": [
       {
@@ -67,6 +67,12 @@
     ],
     "HDFCBANK.NS": [
       {
+        "title": "Asian Equities Traded in the US as American Depositary Receipts Rise in Monday Trading",
+        "publisher": "MT Newswires",
+        "url": "https://finance.yahoo.com/markets/world-indices/articles/asian-equities-traded-us-american-154045924.html",
+        "published": "2026-11-30T15:40:45Z"
+      },
+      {
         "title": "Deutsche Bank (DB) Down 5.9% Since Last Earnings Report: Can It Rebound?",
         "publisher": "Zacks",
         "url": "https://finance.yahoo.com/markets/stocks/articles/deutsche-bank-db-down-5-153010285.html",
@@ -89,15 +95,15 @@
         "publisher": "Retail Banker International",
         "url": "https://finance.yahoo.com/news/sbi-hdfc-icici-retain-systemically-115304861.html",
         "published": "2026-11-24T11:53:04Z"
-      },
-      {
-        "title": "A $3.5 Billion Fund Dumps These 3 Stocks",
-        "publisher": "TIKR",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/3-5-billion-fund-dumps-170801034.html",
-        "published": "2026-11-23T17:08:01Z"
       }
     ],
     "ICICIBANK.NS": [
+      {
+        "title": "Asian Equities Traded in the US as American Depositary Receipts Rise in Monday Trading",
+        "publisher": "MT Newswires",
+        "url": "https://finance.yahoo.com/markets/world-indices/articles/asian-equities-traded-us-american-154045924.html",
+        "published": "2026-11-30T15:40:45Z"
+      },
       {
         "title": "Why Is UBS (UBS) Down 5.7% Since Last Earnings Report?",
         "publisher": "Zacks",
@@ -121,12 +127,6 @@
         "publisher": "MT Newswires",
         "url": "https://finance.yahoo.com/markets/world-indices/articles/asian-equities-traded-us-american-153931695.html",
         "published": "2026-11-17T15:39:31Z"
-      },
-      {
-        "title": "Jindal Power secures $470m funding for Botswana power project",
-        "publisher": "Power Technology",
-        "url": "https://finance.yahoo.com/news/jindal-power-secures-470m-funding-131028508.html",
-        "published": "2026-11-13T13:10:28Z"
       }
     ],
     "SBIN.NS": [
@@ -272,14 +272,14 @@
       },
       {
         "title": "India regulator accuses Nestl\u00e9, Unilever of misleading health claims",
-        "publisher": "Just Drinks",
-        "url": "https://finance.yahoo.com/healthcare/articles/india-regulator-accuses-nestl-unilever-132828149.html",
+        "publisher": "Just Food",
+        "url": "https://finance.yahoo.com/news/india-regulator-accuses-nestl-unilever-132828960.html",
         "published": "2026-10-19T13:28:28Z"
       },
       {
         "title": "India regulator accuses Nestl\u00e9, Unilever of misleading health claims",
-        "publisher": "Just Food",
-        "url": "https://finance.yahoo.com/news/india-regulator-accuses-nestl-unilever-132828960.html",
+        "publisher": "Just Drinks",
+        "url": "https://finance.yahoo.com/healthcare/articles/india-regulator-accuses-nestl-unilever-132828149.html",
         "published": "2026-10-19T13:28:28Z"
       },
       {
@@ -290,6 +290,12 @@
       }
     ],
     "INFY.NS": [
+      {
+        "title": "Boeing stock in focus as visa curbs slow jet talks with foreign airlines",
+        "publisher": "GuruFocus.com",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/boeing-stock-focus-visa-curbs-114134084.html",
+        "published": "2026-11-30T11:41:34Z"
+      },
       {
         "title": "ServiceNow (NOW) Down 16% Since Last Earnings Report: Can It Rebound?",
         "publisher": "Zacks",
@@ -313,12 +319,6 @@
         "publisher": "Motley Fool",
         "url": "https://finance.yahoo.com/technology/ai/articles/servicenow-vs-uipath-technology-stock-190302076.html",
         "published": "2026-11-19T19:03:02Z"
-      },
-      {
-        "title": "Asian Equities Traded in the US as American Depositary Receipts Rise in Wednesday Trading",
-        "publisher": "MT Newswires",
-        "url": "https://finance.yahoo.com/markets/world-indices/articles/asian-equities-traded-us-american-154814184.html",
-        "published": "2026-11-11T15:48:14Z"
       }
     ],
     "SUNPHARMA.NS": [

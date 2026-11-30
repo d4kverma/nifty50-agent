@@ -1,225 +1,225 @@
 {
-  "updated": "2026-11-27T19:25:20+00:00",
+  "updated": "2026-11-30T23:18:16+00:00",
   "quotes": {
     "RELIANCE.NS": {
       "name": "Reliance Industries",
       "price": NaN,
-      "prev_close": 1373.9,
+      "prev_close": 1396.2,
       "change": NaN,
       "pct_change": NaN,
       "day_high": NaN,
       "day_low": NaN,
-      "volume": 12170985,
-      "date": "2026-11-26"
+      "volume": 13382516,
+      "date": "2026-11-27"
     },
     "BHARTIARTL.NS": {
       "name": "Bharti Airtel",
       "price": NaN,
-      "prev_close": 2117.5,
+      "prev_close": 2102.5,
       "change": NaN,
       "pct_change": NaN,
       "day_high": NaN,
       "day_low": NaN,
-      "volume": 3626541,
-      "date": "2026-11-26"
+      "volume": 10425607,
+      "date": "2026-11-27"
     },
     "HDFCBANK.NS": {
       "name": "HDFC Bank",
       "price": NaN,
-      "prev_close": 846.2,
+      "prev_close": 862.0,
       "change": NaN,
       "pct_change": NaN,
       "day_high": NaN,
       "day_low": NaN,
-      "volume": 32944475,
-      "date": "2026-11-26"
+      "volume": 42359406,
+      "date": "2026-11-27"
     },
     "ICICIBANK.NS": {
       "name": "ICICI Bank",
       "price": NaN,
-      "prev_close": 1640.0,
+      "prev_close": 1611.0,
       "change": NaN,
       "pct_change": NaN,
       "day_high": NaN,
       "day_low": NaN,
-      "volume": 8936852,
-      "date": "2026-11-26"
+      "volume": 20944847,
+      "date": "2026-11-27"
     },
     "SBIN.NS": {
       "name": "State Bank of India",
       "price": NaN,
-      "prev_close": 1138.15,
+      "prev_close": 1136.65,
       "change": NaN,
       "pct_change": NaN,
       "day_high": NaN,
       "day_low": NaN,
-      "volume": 7994315,
-      "date": "2026-11-26"
+      "volume": 14187137,
+      "date": "2026-11-27"
     },
     "TCS.NS": {
       "name": "Tata Consultancy Services",
       "price": NaN,
-      "prev_close": 2517.3,
+      "prev_close": 2640.3,
       "change": NaN,
       "pct_change": NaN,
       "day_high": NaN,
       "day_low": NaN,
-      "volume": 3271968,
-      "date": "2026-11-26"
+      "volume": 5330436,
+      "date": "2026-11-27"
     },
     "BAJFINANCE.NS": {
       "name": "Bajaj Finance",
       "price": NaN,
-      "prev_close": 1131.35,
+      "prev_close": 1097.85,
       "change": NaN,
       "pct_change": NaN,
       "day_high": NaN,
       "day_low": NaN,
-      "volume": 6876207,
-      "date": "2026-11-26"
+      "volume": 9686162,
+      "date": "2026-11-27"
     },
     "LT.NS": {
       "name": "Larsen & Toubro",
       "price": NaN,
-      "prev_close": 4156.0,
+      "prev_close": 4132.1,
       "change": NaN,
       "pct_change": NaN,
       "day_high": NaN,
       "day_low": NaN,
-      "volume": 997930,
-      "date": "2026-11-26"
+      "volume": 1927707,
+      "date": "2026-11-27"
     },
     "HINDUNILVR.NS": {
       "name": "Hindustan Unilever",
       "price": NaN,
-      "prev_close": 2141.8,
+      "prev_close": 2130.8,
       "change": NaN,
       "pct_change": NaN,
       "day_high": NaN,
       "day_low": NaN,
-      "volume": 2326072,
-      "date": "2026-11-26"
+      "volume": 5337707,
+      "date": "2026-11-27"
     },
     "INFY.NS": {
       "name": "Infosys",
       "price": NaN,
-      "prev_close": 1130.0,
+      "prev_close": 1183.0,
       "change": NaN,
       "pct_change": NaN,
       "day_high": NaN,
       "day_low": NaN,
-      "volume": 10012843,
-      "date": "2026-11-26"
+      "volume": 20633680,
+      "date": "2026-11-27"
     },
     "SUNPHARMA.NS": {
       "name": "Sun Pharmaceutical Industries",
       "price": NaN,
-      "prev_close": 1901.0,
+      "prev_close": 1915.7,
       "change": NaN,
       "pct_change": NaN,
       "day_high": NaN,
       "day_low": NaN,
-      "volume": 1653879,
-      "date": "2026-11-26"
+      "volume": 4753257,
+      "date": "2026-11-27"
     },
     "MARUTI.NS": {
       "name": "Maruti Suzuki India",
       "price": NaN,
-      "prev_close": 14200.0,
+      "prev_close": 14015.0,
       "change": NaN,
       "pct_change": NaN,
       "day_high": NaN,
       "day_low": NaN,
-      "volume": 392631,
-      "date": "2026-11-26"
+      "volume": 564094,
+      "date": "2026-11-27"
     },
     "TITAN.NS": {
       "name": "Titan Company",
       "price": NaN,
-      "prev_close": 4686.6,
+      "prev_close": 4631.1,
       "change": NaN,
       "pct_change": NaN,
       "day_high": NaN,
       "day_low": NaN,
-      "volume": 1519538,
-      "date": "2026-11-26"
+      "volume": 1463112,
+      "date": "2026-11-27"
     },
     "M&M.NS": {
       "name": "Mahindra & Mahindra",
       "price": NaN,
-      "prev_close": 3509.5,
+      "prev_close": 3487.5,
       "change": NaN,
       "pct_change": NaN,
       "day_high": NaN,
       "day_low": NaN,
-      "volume": 2254303,
-      "date": "2026-11-26"
+      "volume": 2973041,
+      "date": "2026-11-27"
     },
     "ADANIENT.NS": {
       "name": "Adani Enterprises",
       "price": NaN,
-      "prev_close": 2668.5,
+      "prev_close": 2660.0,
       "change": NaN,
       "pct_change": NaN,
       "day_high": NaN,
       "day_low": NaN,
-      "volume": 1623673,
-      "date": "2026-11-26"
+      "volume": 4154824,
+      "date": "2026-11-27"
     },
     "KOTAKBANK.NS": {
       "name": "Kotak Mahindra Bank",
       "price": NaN,
-      "prev_close": 509.0,
+      "prev_close": 509.95,
       "change": NaN,
       "pct_change": NaN,
       "day_high": NaN,
       "day_low": NaN,
-      "volume": 10621423,
-      "date": "2026-11-26"
+      "volume": 26860416,
+      "date": "2026-11-27"
     },
     "ADANIPORTS.NS": {
       "name": "Adani Ports and SEZ",
       "price": NaN,
-      "prev_close": 1926.3,
+      "prev_close": 1911.3,
       "change": NaN,
       "pct_change": NaN,
       "day_high": NaN,
       "day_low": NaN,
-      "volume": 6749836,
-      "date": "2026-11-26"
+      "volume": 5380152,
+      "date": "2026-11-27"
     },
     "AXISBANK.NS": {
       "name": "Axis Bank",
       "price": NaN,
-      "prev_close": 1418.1,
+      "prev_close": 1408.0,
       "change": NaN,
       "pct_change": NaN,
       "day_high": NaN,
       "day_low": NaN,
-      "volume": 5673144,
-      "date": "2026-11-26"
+      "volume": 11029381,
+      "date": "2026-11-27"
     },
     "HCLTECH.NS": {
       "name": "HCL Technologies",
       "price": NaN,
-      "prev_close": 1380.0,
+      "prev_close": 1468.6,
       "change": NaN,
       "pct_change": NaN,
       "day_high": NaN,
       "day_low": NaN,
-      "volume": 3645500,
-      "date": "2026-11-26"
+      "volume": 6485699,
+      "date": "2026-11-27"
     },
     "ITC.NS": {
       "name": "ITC",
       "price": NaN,
-      "prev_close": 309.25,
+      "prev_close": 307.0,
       "change": NaN,
       "pct_change": NaN,
       "day_high": NaN,
       "day_low": NaN,
-      "volume": 12534210,
-      "date": "2026-11-26"
+      "volume": 23815898,
+      "date": "2026-11-27"
     }
   }
 }
