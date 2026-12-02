@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-30T23:18:40+00:00",
+  "updated": "2026-12-02T07:51:00+00:00",
   "news": {
     "RELIANCE.NS": [
       {
@@ -131,6 +131,12 @@
     ],
     "SBIN.NS": [
       {
+        "title": "India\u2019s Central Bank Rolls Back Special Dollar Support for Oil Refiners",
+        "publisher": "Oilprice.com",
+        "url": "https://finance.yahoo.com/energy/articles/india-central-bank-rolls-back-111500270.html",
+        "published": "2026-12-01T11:15:00Z"
+      },
+      {
         "title": "European Stock Indexes Rise as Tech Rally Extends",
         "publisher": "The Wall Street Journal",
         "url": "https://www.wsj.com/finance/stocks/nikkei-rises-0-4-led-by-banks-trading-houses-7e23720e?siteid=yhoof2&yptr=yahoo",
@@ -153,12 +159,6 @@
         "publisher": "Yahoo Finance Video",
         "url": "https://finance.yahoo.com/video/japans-largest-financial-institutions-tap-solana-for-stablecoin-payments-and-tokenization-222052454.html",
         "published": "2026-11-25T18:30:00Z"
-      },
-      {
-        "title": "Japan's biggest banks pick Solana as Fidelity adds DeFi tokens",
-        "publisher": "Yahoo Finance Video",
-        "url": "https://finance.yahoo.com/video/japans-biggest-banks-pick-solana-as-fidelity-adds-defi-tokens-222056705.html",
-        "published": "2026-11-25T17:00:00Z"
       }
     ],
     "TCS.NS": [
@@ -272,14 +272,14 @@
       },
       {
         "title": "India regulator accuses Nestl\u00e9, Unilever of misleading health claims",
-        "publisher": "Just Food",
-        "url": "https://finance.yahoo.com/news/india-regulator-accuses-nestl-unilever-132828960.html",
+        "publisher": "Just Drinks",
+        "url": "https://finance.yahoo.com/healthcare/articles/india-regulator-accuses-nestl-unilever-132828149.html",
         "published": "2026-10-19T13:28:28Z"
       },
       {
         "title": "India regulator accuses Nestl\u00e9, Unilever of misleading health claims",
-        "publisher": "Just Drinks",
-        "url": "https://finance.yahoo.com/healthcare/articles/india-regulator-accuses-nestl-unilever-132828149.html",
+        "publisher": "Just Food",
+        "url": "https://finance.yahoo.com/news/india-regulator-accuses-nestl-unilever-132828960.html",
         "published": "2026-10-19T13:28:28Z"
       },
       {
