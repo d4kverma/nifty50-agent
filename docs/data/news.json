@@ -1,7 +1,13 @@
 {
-  "updated": "2026-12-02T07:51:00+00:00",
+  "updated": "2026-12-03T12:29:57+00:00",
   "news": {
     "RELIANCE.NS": [
+      {
+        "title": "Ambani\u2019s Jio takes aim at the US enterprise AI market in $480M venture with Accenture",
+        "publisher": "TechCrunch",
+        "url": "https://finance.yahoo.com/technology/ai/articles/ambani-jio-takes-aim-u-130150383.html",
+        "published": "2026-12-02T13:01:50Z"
+      },
       {
         "title": "Reliance Industries (NSEI:RELIANCE) Stock Sees Modest Fair Value Cut As Growth Assumptions Ease",
         "publisher": "Simply Wall St.",
@@ -25,12 +31,6 @@
         "publisher": "Offshore Technology",
         "url": "https://finance.yahoo.com/news/reliance-plans-4-6bn-investment-105018840.html",
         "published": "2026-11-13T10:50:18Z"
-      },
-      {
-        "title": "Reliance Industries Ltd (WBO:RLI) (Q2 2027) Earnings Call Highlights: Record EBITDA and PAT as ...",
-        "publisher": "GuruFocus.com",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/reliance-industries-ltd-wbo-rli-070425946.html",
-        "published": "2026-11-03T07:04:25Z"
       }
     ],
     "BHARTIARTL.NS": [
@@ -99,6 +99,12 @@
     ],
     "ICICIBANK.NS": [
       {
+        "title": "Asian Equities Traded in the US as American Depositary Receipts Fall in Wednesday Trading",
+        "publisher": "MT Newswires",
+        "url": "https://finance.yahoo.com/markets/world-indices/articles/asian-equities-traded-us-american-154230636.html",
+        "published": "2026-12-02T15:42:30Z"
+      },
+      {
         "title": "Asian Equities Traded in the US as American Depositary Receipts Rise in Monday Trading",
         "publisher": "MT Newswires",
         "url": "https://finance.yahoo.com/markets/world-indices/articles/asian-equities-traded-us-american-154045924.html",
@@ -121,12 +127,6 @@
         "publisher": "Zacks",
         "url": "https://finance.yahoo.com/markets/stocks/articles/icici-bank-hits-52-week-164500260.html",
         "published": "2026-11-18T16:45:00Z"
-      },
-      {
-        "title": "Asian Equities Traded in the US as American Depositary Receipts Fall Sharply in Tuesday Trading",
-        "publisher": "MT Newswires",
-        "url": "https://finance.yahoo.com/markets/world-indices/articles/asian-equities-traded-us-american-153931695.html",
-        "published": "2026-11-17T15:39:31Z"
       }
     ],
     "SBIN.NS": [
@@ -207,12 +207,6 @@
         "published": "2026-11-17T09:04:24Z"
       },
       {
-        "title": "Jefferies sees brighter India outlook as credit, capital flows ramp up; removes HDFC Bank in portfolio revamp",
-        "publisher": "Reuters",
-        "url": "https://finance.yahoo.com/news/jefferies-sees-brighter-india-outlook-065314636.html",
-        "published": "2026-08-07T06:53:14Z"
-      },
-      {
         "title": "Bajaj Finserv Ltd (BOM:532978) (Q1 2027) Earnings Call Highlights: Strong Growth Amid Insurance ...",
         "publisher": "GuruFocus.com",
         "url": "https://finance.yahoo.com/markets/stocks/articles/bajaj-finserv-ltd-bom-532978-190139205.html",
@@ -223,6 +217,12 @@
         "publisher": "Reuters",
         "url": "https://finance.yahoo.com/news/indias-bajaj-finance-record-high-043826183.html",
         "published": "2026-07-31T10:15:48Z"
+      },
+      {
+        "title": "Bajaj Finance Ltd (BOM:500034) (Q1 2027) Earnings Call Highlights: Record Customer Additions ...",
+        "publisher": "GuruFocus.com",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/bajaj-finance-ltd-bom-500034-210105931.html",
+        "published": "2026-07-30T21:01:05Z"
       }
     ],
     "LT.NS": [
@@ -272,14 +272,14 @@
       },
       {
         "title": "India regulator accuses Nestl\u00e9, Unilever of misleading health claims",
-        "publisher": "Just Drinks",
-        "url": "https://finance.yahoo.com/healthcare/articles/india-regulator-accuses-nestl-unilever-132828149.html",
+        "publisher": "Just Food",
+        "url": "https://finance.yahoo.com/news/india-regulator-accuses-nestl-unilever-132828960.html",
         "published": "2026-10-19T13:28:28Z"
       },
       {
         "title": "India regulator accuses Nestl\u00e9, Unilever of misleading health claims",
-        "publisher": "Just Food",
-        "url": "https://finance.yahoo.com/news/india-regulator-accuses-nestl-unilever-132828960.html",
+        "publisher": "Just Drinks",
+        "url": "https://finance.yahoo.com/healthcare/articles/india-regulator-accuses-nestl-unilever-132828149.html",
         "published": "2026-10-19T13:28:28Z"
       },
       {
@@ -290,6 +290,12 @@
       }
     ],
     "INFY.NS": [
+      {
+        "title": "Trump\u2019s Immigration Crackdown Bars Microsoft From Sponsoring Green Cards. That\u2019s a Cost Problem for Its Engineers",
+        "publisher": "TIKR",
+        "url": "https://finance.yahoo.com/technology/articles/trump-immigration-crackdown-bars-microsoft-043437293.html",
+        "published": "2026-12-02T04:34:37Z"
+      },
       {
         "title": "Boeing stock in focus as visa curbs slow jet talks with foreign airlines",
         "publisher": "GuruFocus.com",
@@ -313,12 +319,6 @@
         "publisher": "MT Newswires",
         "url": "https://finance.yahoo.com/markets/world-indices/articles/asian-equities-traded-us-american-154223820.html",
         "published": "2026-11-24T15:42:23Z"
-      },
-      {
-        "title": "ServiceNow vs. UiPath: Which Technology Stock Is a Better Buy for 2027?",
-        "publisher": "Motley Fool",
-        "url": "https://finance.yahoo.com/technology/ai/articles/servicenow-vs-uipath-technology-stock-190302076.html",
-        "published": "2026-11-19T19:03:02Z"
       }
     ],
     "SUNPHARMA.NS": [
@@ -379,10 +379,10 @@
         "published": "2026-08-15T01:04:55Z"
       },
       {
-        "title": "Maruti Suzuki eyes 6.3 million-unit India car market by FY31",
-        "publisher": "Just Auto",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/maruti-suzuki-eyes-6-3-160907516.html",
-        "published": "2026-08-10T16:09:07Z"
+        "title": "Exclusive-Emails reveal Indian carmakers' fuel contamination worries before public retreat",
+        "publisher": "Reuters",
+        "url": "https://finance.yahoo.com/news/exclusive-emails-reveal-indian-carmakers-060120603.html",
+        "published": "2026-08-13T06:01:20Z"
       }
     ],
     "TITAN.NS": [
@@ -533,10 +533,10 @@
         "published": "2026-09-20T05:15:15Z"
       },
       {
-        "title": "India's Adani Ports posts higher profit on domestic demand",
-        "publisher": "Reuters",
-        "url": "https://finance.yahoo.com/news/indias-adani-ports-posts-higher-084229648.html",
-        "published": "2026-07-29T08:42:29Z"
+        "title": "Gautam Adani\u2019s Net Worth Swells By $2 Billion\u2014Becomes Asia\u2019s Richest Person",
+        "publisher": "Forbes",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/gautam-adani-net-worth-swells-143311633.html",
+        "published": "2026-06-05T14:33:11Z"
       }
     ],
     "AXISBANK.NS": [
