@@ -1,7 +1,13 @@
 {
-  "updated": "2026-12-03T12:29:57+00:00",
+  "updated": "2026-12-04T18:56:11+00:00",
   "news": {
     "RELIANCE.NS": [
+      {
+        "title": "Accenture and India\u2019s Jio to set up $480m enterprise autonomy venture",
+        "publisher": "Investment Monitor",
+        "url": "https://finance.yahoo.com/technology/articles/accenture-india-jio-set-480m-121643314.html",
+        "published": "2026-12-04T12:16:43Z"
+      },
       {
         "title": "Ambani\u2019s Jio takes aim at the US enterprise AI market in $480M venture with Accenture",
         "publisher": "TechCrunch",
@@ -25,15 +31,15 @@
         "publisher": "Oilprice.com",
         "url": "https://finance.yahoo.com/energy/articles/reliance-bets-1-6-billion-163000116.html",
         "published": "2026-11-17T16:30:00Z"
-      },
-      {
-        "title": "Reliance plans $4.6bn investment in Andhra Pradesh coal-to-gas project",
-        "publisher": "Offshore Technology",
-        "url": "https://finance.yahoo.com/news/reliance-plans-4-6bn-investment-105018840.html",
-        "published": "2026-11-13T10:50:18Z"
       }
     ],
     "BHARTIARTL.NS": [
+      {
+        "title": "The Indian Stock Market Is Suddenly Hot Again. Money Could Keep Pouring In.",
+        "publisher": "Barrons.com",
+        "url": "https://www.barrons.com/articles/india-stock-market-hot-again-f117a53a?siteid=yhoof2&yptr=yahoo",
+        "published": "2026-12-03T16:15:00Z"
+      },
       {
         "title": "Bharti Airtel Ltd (BOM:532454) (Q2 2027) Earnings Call Highlights: Strong Cash Flow, Record ...",
         "publisher": "GuruFocus.com",
@@ -57,15 +63,27 @@
         "publisher": "Simply Wall St.",
         "url": "https://finance.yahoo.com/markets/stocks/articles/jio-ipo-buzz-investors-looking-041752746.html",
         "published": "2026-10-20T04:17:52Z"
-      },
-      {
-        "title": "Airtel Mobile Commerce (LSE:AMC) Shares Dropped, What Is Behind The Move?",
-        "publisher": "Simply Wall St.",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/airtel-mobile-commerce-lse-amc-071705098.html",
-        "published": "2026-10-13T07:17:05Z"
       }
     ],
     "HDFCBANK.NS": [
+      {
+        "title": "3 Indian Bank Stocks Facing The Real Test Of Higher For Longer Rates",
+        "publisher": "Simply Wall St.",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/3-indian-bank-stocks-facing-111417182.html",
+        "published": "2026-12-04T11:14:17Z"
+      },
+      {
+        "title": "India raises policy rate by a surprise 50 bps as inflation risks grow",
+        "publisher": "Reuters",
+        "url": "https://finance.yahoo.com/economy/policy/articles/india-raises-policy-rate-surprise-044638277.html",
+        "published": "2026-12-04T05:41:38Z"
+      },
+      {
+        "title": "The Indian Stock Market Is Suddenly Hot Again. Money Could Keep Pouring In.",
+        "publisher": "Barrons.com",
+        "url": "https://www.barrons.com/articles/india-stock-market-hot-again-f117a53a?siteid=yhoof2&yptr=yahoo",
+        "published": "2026-12-03T16:15:00Z"
+      },
       {
         "title": "Asian Equities Traded in the US as American Depositary Receipts Rise in Monday Trading",
         "publisher": "MT Newswires",
@@ -77,27 +95,21 @@
         "publisher": "Zacks",
         "url": "https://finance.yahoo.com/markets/stocks/articles/deutsche-bank-db-down-5-153010285.html",
         "published": "2026-11-27T15:30:10Z"
-      },
-      {
-        "title": "Asian Equities Traded in the US as American Depositary Receipts Tumble in Wednesday Trading",
-        "publisher": "MT Newswires",
-        "url": "https://finance.yahoo.com/markets/world-indices/articles/asian-equities-traded-us-american-154625646.html",
-        "published": "2026-11-25T15:46:25Z"
-      },
-      {
-        "title": "India\u2019s Largest Private Lender Is Lagging \u2013 HDFC (HDB) Made into Our 2027 Bargain List",
-        "publisher": "Insider Monkey",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/india-largest-private-lender-lagging-213822712.html",
-        "published": "2026-11-24T21:38:22Z"
-      },
-      {
-        "title": "SBI, HDFC, and ICICI retain systemically important bank status",
-        "publisher": "Retail Banker International",
-        "url": "https://finance.yahoo.com/news/sbi-hdfc-icici-retain-systemically-115304861.html",
-        "published": "2026-11-24T11:53:04Z"
       }
     ],
     "ICICIBANK.NS": [
+      {
+        "title": "Asian Equities Traded in the US as American Depositary Receipts Fall in Friday Trading",
+        "publisher": "MT Newswires",
+        "url": "https://finance.yahoo.com/markets/world-indices/articles/asian-equities-traded-us-american-154744930.html",
+        "published": "2026-12-04T15:47:44Z"
+      },
+      {
+        "title": "3 Indian Bank Stocks Facing The Real Test Of Higher For Longer Rates",
+        "publisher": "Simply Wall St.",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/3-indian-bank-stocks-facing-111417182.html",
+        "published": "2026-12-04T11:14:17Z"
+      },
       {
         "title": "Asian Equities Traded in the US as American Depositary Receipts Fall in Wednesday Trading",
         "publisher": "MT Newswires",
@@ -115,21 +127,15 @@
         "publisher": "Zacks",
         "url": "https://finance.yahoo.com/markets/stocks/articles/why-ubs-ubs-down-5-153020515.html",
         "published": "2026-11-27T15:30:20Z"
-      },
-      {
-        "title": "SBI, HDFC, and ICICI retain systemically important bank status",
-        "publisher": "Retail Banker International",
-        "url": "https://finance.yahoo.com/news/sbi-hdfc-icici-retain-systemically-115304861.html",
-        "published": "2026-11-24T11:53:04Z"
-      },
-      {
-        "title": "ICICI Bank Hits a 52-Week High: Can Growth Drivers Sustain the Rally?",
-        "publisher": "Zacks",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/icici-bank-hits-52-week-164500260.html",
-        "published": "2026-11-18T16:45:00Z"
       }
     ],
     "SBIN.NS": [
+      {
+        "title": "3 Indian Bank Stocks Facing The Real Test Of Higher For Longer Rates",
+        "publisher": "Simply Wall St.",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/3-indian-bank-stocks-facing-111417182.html",
+        "published": "2026-12-04T11:14:17Z"
+      },
       {
         "title": "India\u2019s Central Bank Rolls Back Special Dollar Support for Oil Refiners",
         "publisher": "Oilprice.com",
@@ -153,12 +159,6 @@
         "publisher": "IntelliNews",
         "url": "https://finance.yahoo.com/markets/crypto/articles/korea-pulls-plug-crypto-barons-000626595.html",
         "published": "2026-11-27T00:06:26Z"
-      },
-      {
-        "title": "Japan's largest financial institutions tap Solana for stablecoin payments and tokenization",
-        "publisher": "Yahoo Finance Video",
-        "url": "https://finance.yahoo.com/video/japans-largest-financial-institutions-tap-solana-for-stablecoin-payments-and-tokenization-222052454.html",
-        "published": "2026-11-25T18:30:00Z"
       }
     ],
     "TCS.NS": [
@@ -227,6 +227,12 @@
     ],
     "LT.NS": [
       {
+        "title": "India raises policy rate by a surprise 50 bps as inflation risks grow",
+        "publisher": "Reuters",
+        "url": "https://finance.yahoo.com/economy/policy/articles/india-raises-policy-rate-surprise-044638277.html",
+        "published": "2026-12-04T05:41:38Z"
+      },
+      {
         "title": "L&T secures order for Noida Metro Aqua Line extension project",
         "publisher": "World Construction Network",
         "url": "https://finance.yahoo.com/news/l-t-secures-order-noida-090739889.html",
@@ -249,12 +255,6 @@
         "publisher": "Simply Wall St.",
         "url": "https://finance.yahoo.com/markets/stocks/articles/india-infrastructure-stocks-riding-supply-080913183.html",
         "published": "2026-10-25T08:09:13Z"
-      },
-      {
-        "title": "L&T receives LNTP for 1.6GW Chandrapura thermal project in India",
-        "publisher": "Power Technology",
-        "url": "https://finance.yahoo.com/news/l-t-receives-lntp-1-134408314.html",
-        "published": "2026-10-08T13:44:08Z"
       }
     ],
     "HINDUNILVR.NS": [
@@ -272,14 +272,14 @@
       },
       {
         "title": "India regulator accuses Nestl\u00e9, Unilever of misleading health claims",
-        "publisher": "Just Food",
-        "url": "https://finance.yahoo.com/news/india-regulator-accuses-nestl-unilever-132828960.html",
+        "publisher": "Just Drinks",
+        "url": "https://finance.yahoo.com/healthcare/articles/india-regulator-accuses-nestl-unilever-132828149.html",
         "published": "2026-10-19T13:28:28Z"
       },
       {
         "title": "India regulator accuses Nestl\u00e9, Unilever of misleading health claims",
-        "publisher": "Just Drinks",
-        "url": "https://finance.yahoo.com/healthcare/articles/india-regulator-accuses-nestl-unilever-132828149.html",
+        "publisher": "Just Food",
+        "url": "https://finance.yahoo.com/news/india-regulator-accuses-nestl-unilever-132828960.html",
         "published": "2026-10-19T13:28:28Z"
       },
       {
@@ -290,6 +290,12 @@
       }
     ],
     "INFY.NS": [
+      {
+        "title": "Amdocs (DOX) Up 1.3% Since Last Earnings Report: Can It Continue?",
+        "publisher": "Zacks",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/amdocs-dox-1-3-since-153011932.html",
+        "published": "2026-12-03T15:30:11Z"
+      },
       {
         "title": "Trump\u2019s Immigration Crackdown Bars Microsoft From Sponsoring Green Cards. That\u2019s a Cost Problem for Its Engineers",
         "publisher": "TIKR",
@@ -313,12 +319,6 @@
         "publisher": "MT Newswires",
         "url": "https://finance.yahoo.com/markets/world-indices/articles/asian-equities-traded-us-american-154625646.html",
         "published": "2026-11-25T15:46:25Z"
-      },
-      {
-        "title": "Asian Equities Traded in the US as American Depositary Receipts Drop Sharply in Tuesday Trading",
-        "publisher": "MT Newswires",
-        "url": "https://finance.yahoo.com/markets/world-indices/articles/asian-equities-traded-us-american-154223820.html",
-        "published": "2026-11-24T15:42:23Z"
       }
     ],
     "SUNPHARMA.NS": [
@@ -541,6 +541,12 @@
     ],
     "AXISBANK.NS": [
       {
+        "title": "Walmart-owned Flipkart names Rohit Bhagat as CEO",
+        "publisher": "Retail Insight Network",
+        "url": "https://finance.yahoo.com/news/walmart-owned-flipkart-names-rohit-092437026.html",
+        "published": "2026-12-04T09:24:37Z"
+      },
+      {
         "title": "Jindal Power secures $470m funding for Botswana power project",
         "publisher": "Power Technology",
         "url": "https://finance.yahoo.com/news/jindal-power-secures-470m-funding-131028508.html",
@@ -563,15 +569,15 @@
         "publisher": "Quartz",
         "url": "https://finance.yahoo.com/technology/articles/apple-pay-launches-india-axis-125526294.html",
         "published": "2026-09-30T12:55:26Z"
-      },
-      {
-        "title": "Apple Launches Mobile Payment Services in India",
-        "publisher": "The Wall Street Journal",
-        "url": "https://www.wsj.com/tech/apple-launches-mobile-payment-services-in-india-8453423b?siteid=yhoof2&yptr=yahoo",
-        "published": "2026-09-30T07:30:00Z"
       }
     ],
     "HCLTECH.NS": [
+      {
+        "title": "ANT Stock Surges Over 9% To Fresh Record High, Up 47% From IPO Price",
+        "publisher": "Stocktwits",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/ant-stock-surges-over-9-175130436.html",
+        "published": "2026-12-03T17:51:30Z"
+      },
       {
         "title": "CORPWATCH: India's IT giants turn captive tech centres into billion-dollar deals",
         "publisher": "IntelliNews",
@@ -595,12 +601,6 @@
         "publisher": "Fortune",
         "url": "https://finance.yahoo.com/technology/articles/satya-nadella-went-h-1b-193752422.html",
         "published": "2026-10-12T19:37:52Z"
-      },
-      {
-        "title": "Why Infosys Can Shrug Off the US Green-Card Suspension, For Now",
-        "publisher": "TIKR",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/why-infosys-shrug-off-us-065617881.html",
-        "published": "2026-10-11T06:56:17Z"
       }
     ],
     "ITC.NS": []
