@@ -1,10 +1,10 @@
 {
-  "updated": "2026-12-04T18:55:58+00:00",
+  "updated": "2026-12-07T23:44:59+00:00",
   "fundamentals": {
     "RELIANCE.NS": {
-      "market_cap_cr": 1815516.4,
+      "market_cap_cr": null,
       "pe_ratio": 22.1,
-      "forward_pe": 18.3,
+      "forward_pe": 18.1,
       "eps": 60.68,
       "dividend_yield_pct": 0.45,
       "week52_high": 1611.8,
@@ -15,9 +15,9 @@
       "beta": 0.147
     },
     "BHARTIARTL.NS": {
-      "market_cap_cr": 1278462.9,
-      "pe_ratio": 40.3,
-      "forward_pe": 24.8,
+      "market_cap_cr": 1282206.6,
+      "pe_ratio": 40.5,
+      "forward_pe": 24.9,
       "eps": 50.79,
       "dividend_yield_pct": 1.17,
       "week52_high": 2172.9,
@@ -28,12 +28,12 @@
       "beta": -0.043
     },
     "HDFCBANK.NS": {
-      "market_cap_cr": 1330642.7,
-      "pe_ratio": 18.8,
-      "forward_pe": 14.1,
+      "market_cap_cr": 1341292.8,
+      "pe_ratio": 19.0,
+      "forward_pe": 14.2,
       "eps": 45.75,
       "dividend_yield_pct": 1.51,
-      "week52_high": 1008.0,
+      "week52_high": 1006.5,
       "week52_low": 669.2,
       "sector": "Financial Services",
       "industry": "Banks - Regional",
@@ -41,11 +41,11 @@
       "beta": 0.343
     },
     "ICICIBANK.NS": {
-      "market_cap_cr": 1195049.4,
-      "pe_ratio": 20.4,
-      "forward_pe": 16.9,
-      "eps": 81.43,
-      "dividend_yield_pct": 0.73,
+      "market_cap_cr": 1187294.2,
+      "pe_ratio": 20.7,
+      "forward_pe": 16.8,
+      "eps": 79.73,
+      "dividend_yield_pct": 0.72,
       "week52_high": 1685.1,
       "week52_low": 1187.6,
       "sector": "Financial Services",
@@ -54,11 +54,11 @@
       "beta": 0.156
     },
     "SBIN.NS": {
-      "market_cap_cr": 1040198.3,
+      "market_cap_cr": 1042875.2,
       "pe_ratio": 11.5,
       "forward_pe": 10.6,
       "eps": 97.97,
-      "dividend_yield_pct": 1.55,
+      "dividend_yield_pct": 1.54,
       "week52_high": 1234.7,
       "week52_low": 933.9,
       "sector": "Financial Services",
@@ -67,11 +67,11 @@
       "beta": 0.34
     },
     "TCS.NS": {
-      "market_cap_cr": 921165.1,
-      "pe_ratio": 17.8,
-      "forward_pe": 15.8,
+      "market_cap_cr": null,
+      "pe_ratio": 18.7,
+      "forward_pe": 16.6,
       "eps": 142.66,
-      "dividend_yield_pct": 1.92,
+      "dividend_yield_pct": 1.89,
       "week52_high": 3350.0,
       "week52_low": 1976.8,
       "sector": "Technology",
@@ -80,11 +80,11 @@
       "beta": 0.066
     },
     "BAJFINANCE.NS": {
-      "market_cap_cr": 672150.2,
-      "pe_ratio": 30.5,
-      "forward_pe": 21.1,
+      "market_cap_cr": 689516.5,
+      "pe_ratio": 31.3,
+      "forward_pe": 21.5,
       "eps": 34.78,
-      "dividend_yield_pct": 0.49,
+      "dividend_yield_pct": 0.51,
       "week52_high": 1176.4,
       "week52_low": 787.9,
       "sector": "Financial Services",
@@ -93,9 +93,9 @@
       "beta": 0.28
     },
     "LT.NS": {
-      "market_cap_cr": 565586.0,
-      "pe_ratio": 31.7,
-      "forward_pe": 22.8,
+      "market_cap_cr": 570993.2,
+      "pe_ratio": 32.0,
+      "forward_pe": 23.0,
       "eps": 129.82,
       "dividend_yield_pct": 0.92,
       "week52_high": 4440.0,
@@ -106,11 +106,11 @@
       "beta": 0.478
     },
     "HINDUNILVR.NS": {
-      "market_cap_cr": 518554.8,
-      "pe_ratio": 49.0,
-      "forward_pe": 41.4,
+      "market_cap_cr": 523465.4,
+      "pe_ratio": 49.5,
+      "forward_pe": 41.8,
       "eps": 45.04,
-      "dividend_yield_pct": 1.89,
+      "dividend_yield_pct": 1.86,
       "week52_high": 2479.6,
       "week52_low": 1758.2,
       "sector": "Consumer Defensive",
@@ -119,11 +119,11 @@
       "beta": 0.283
     },
     "INFY.NS": {
-      "market_cap_cr": 474453.8,
-      "pe_ratio": 15.6,
-      "forward_pe": 14.7,
+      "market_cap_cr": 494950.2,
+      "pe_ratio": 16.3,
+      "forward_pe": 15.3,
       "eps": 75.1,
-      "dividend_yield_pct": 4.51,
+      "dividend_yield_pct": 4.44,
       "week52_high": 1728.0,
       "week52_low": 980.4,
       "sector": "Technology",
@@ -132,11 +132,11 @@
       "beta": 0.02
     },
     "SUNPHARMA.NS": {
-      "market_cap_cr": 449251.5,
-      "pe_ratio": 41.0,
-      "forward_pe": 30.0,
+      "market_cap_cr": 459472.6,
+      "pe_ratio": 41.9,
+      "forward_pe": 30.7,
       "eps": 45.7,
-      "dividend_yield_pct": 0.84,
+      "dividend_yield_pct": 0.85,
       "week52_high": 2046.9,
       "week52_low": 1583.7,
       "sector": "Healthcare",
@@ -145,11 +145,11 @@
       "beta": 0.114
     },
     "MARUTI.NS": {
-      "market_cap_cr": 425103.7,
-      "pe_ratio": 31.6,
-      "forward_pe": 24.6,
+      "market_cap_cr": 427304.5,
+      "pe_ratio": 31.8,
+      "forward_pe": 24.7,
       "eps": 427.83,
-      "dividend_yield_pct": 1.03,
+      "dividend_yield_pct": 1.04,
       "week52_high": 17370.0,
       "week52_low": 10985.0,
       "sector": "Consumer Cyclical",
@@ -158,9 +158,9 @@
       "beta": 0.222
     },
     "TITAN.NS": {
-      "market_cap_cr": 405945.4,
-      "pe_ratio": 57.7,
-      "forward_pe": 51.6,
+      "market_cap_cr": 414232.9,
+      "pe_ratio": 58.9,
+      "forward_pe": 52.7,
       "eps": 79.23,
       "dividend_yield_pct": 0.33,
       "week52_high": 5186.7,
@@ -171,9 +171,9 @@
       "beta": 0.227
     },
     "M&M.NS": {
-      "market_cap_cr": 406458.0,
-      "pe_ratio": 19.6,
-      "forward_pe": 22.0,
+      "market_cap_cr": 404656.9,
+      "pe_ratio": 19.5,
+      "forward_pe": 21.9,
       "eps": 172.65,
       "dividend_yield_pct": 0.97,
       "week52_high": 3839.9,
@@ -184,9 +184,9 @@
       "beta": 0.248
     },
     "ADANIENT.NS": {
-      "market_cap_cr": 353714.2,
+      "market_cap_cr": 353849.5,
       "pe_ratio": 55.7,
-      "forward_pe": 46.4,
+      "forward_pe": 46.5,
       "eps": 46.91,
       "dividend_yield_pct": 0.05,
       "week52_high": 3245.0,
@@ -197,11 +197,11 @@
       "beta": 0.856
     },
     "KOTAKBANK.NS": {
-      "market_cap_cr": 527242.3,
-      "pe_ratio": 24.6,
-      "forward_pe": 21.6,
+      "market_cap_cr": 519730.8,
+      "pe_ratio": 24.2,
+      "forward_pe": 21.3,
       "eps": 21.58,
-      "dividend_yield_pct": 0.13,
+      "dividend_yield_pct": 0.12,
       "week52_high": 537.05,
       "week52_low": 345.5,
       "sector": "Financial Services",
@@ -210,9 +210,9 @@
       "beta": 0.235
     },
     "ADANIPORTS.NS": {
-      "market_cap_cr": 441669.0,
-      "pe_ratio": 32.0,
-      "forward_pe": 24.0,
+      "market_cap_cr": 442936.1,
+      "pe_ratio": 32.1,
+      "forward_pe": 24.1,
       "eps": 59.92,
       "dividend_yield_pct": 0.39,
       "week52_high": 1979.0,
@@ -223,9 +223,9 @@
       "beta": 0.453
     },
     "AXISBANK.NS": {
-      "market_cap_cr": 449581.2,
-      "pe_ratio": 15.1,
-      "forward_pe": 11.8,
+      "market_cap_cr": 453008.3,
+      "pe_ratio": 15.2,
+      "forward_pe": 12.4,
       "eps": 95.83,
       "dividend_yield_pct": 0.07,
       "week52_high": 1462.7,
@@ -236,11 +236,11 @@
       "beta": 0.355
     },
     "HCLTECH.NS": {
-      "market_cap_cr": 389429.3,
-      "pe_ratio": 21.3,
-      "forward_pe": 18.0,
-      "eps": 67.59,
-      "dividend_yield_pct": 3.48,
+      "market_cap_cr": 409241.8,
+      "pe_ratio": 22.6,
+      "forward_pe": 18.9,
+      "eps": 66.79,
+      "dividend_yield_pct": 3.34,
       "week52_high": 1780.1,
       "week52_low": 1030.0,
       "sector": "Technology",
@@ -249,11 +249,11 @@
       "beta": -0.05
     },
     "ITC.NS": {
-      "market_cap_cr": 378675.5,
-      "pe_ratio": 20.0,
-      "forward_pe": 18.3,
+      "market_cap_cr": 381620.7,
+      "pe_ratio": 20.2,
+      "forward_pe": 18.5,
       "eps": 15.07,
-      "dividend_yield_pct": 5.35,
+      "dividend_yield_pct": 5.3,
       "week52_high": 409.5,
       "week52_low": 252.8,
       "sector": "Consumer Defensive",
