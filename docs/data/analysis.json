@@ -1,23 +1,17 @@
 {
-  "updated": "2026-12-08T21:53:23+00:00",
+  "updated": "2026-12-10T00:46:25+00:00",
   "analysis": {
     "RELIANCE.NS": {
-      "sma20": 1355.43,
-      "sma50": 1266.58,
-      "rsi14": 48.42,
-      "macd": 22.33,
-      "macd_signal": 30.87,
+      "sma20": 1355.79,
+      "sma50": 1268.16,
+      "rsi14": 38.45,
+      "macd": 18.71,
+      "macd_signal": 28.44,
       "signal": "Bullish",
       "action": "BUY",
-      "action_reason": "Uptrend (SMA20 1355 > SMA50 1267), RSI 48 not overbought.",
+      "action_reason": "Uptrend (SMA20 1356 > SMA50 1268), RSI 38 not overbought.",
       "exit_rule": "Exit if SMA20 crosses back below SMA50, or RSI rises above 70 (overbought \u2014 consider booking profit).",
       "history": [
-        {
-          "date": "2026-03-13",
-          "close": 1374.35,
-          "sma20": 1398.48,
-          "sma50": 1427.3
-        },
         {
           "date": "2026-03-16",
           "close": 1388.68,
@@ -1091,26 +1085,26 @@
           "close": 1339.0,
           "sma20": 1355.43,
           "sma50": 1266.58
+        },
+        {
+          "date": "2026-12-08",
+          "close": 1327.1,
+          "sma20": 1355.79,
+          "sma50": 1268.16
         }
       ]
     },
     "BHARTIARTL.NS": {
-      "sma20": 2104.39,
-      "sma50": 1964.79,
-      "rsi14": 35.28,
-      "macd": 21.52,
-      "macd_signal": 39.59,
+      "sma20": 2100.72,
+      "sma50": 1968.8,
+      "rsi14": 34.65,
+      "macd": 16.22,
+      "macd_signal": 34.91,
       "signal": "Bullish",
       "action": "BUY",
-      "action_reason": "Uptrend (SMA20 2104 > SMA50 1965), RSI 35 not overbought.",
+      "action_reason": "Uptrend (SMA20 2101 > SMA50 1969), RSI 35 not overbought.",
       "exit_rule": "Exit if SMA20 crosses back below SMA50, or RSI rises above 70 (overbought \u2014 consider booking profit).",
       "history": [
-        {
-          "date": "2026-03-13",
-          "close": 1780.99,
-          "sma20": 1895.57,
-          "sma50": 1956.92
-        },
         {
           "date": "2026-03-16",
           "close": 1766.57,
@@ -2184,26 +2178,26 @@
           "close": 2055.0,
           "sma20": 2104.39,
           "sma50": 1964.79
+        },
+        {
+          "date": "2026-12-08",
+          "close": 2033.8,
+          "sma20": 2100.72,
+          "sma50": 1968.8
         }
       ]
     },
     "HDFCBANK.NS": {
-      "sma20": 834.68,
-      "sma50": 760.57,
-      "rsi14": 65.68,
-      "macd": 32.94,
-      "macd_signal": 33.03,
+      "sma20": 838.81,
+      "sma50": 763.24,
+      "rsi14": 66.68,
+      "macd": 32.19,
+      "macd_signal": 32.87,
       "signal": "Bullish",
       "action": "BUY",
-      "action_reason": "Uptrend (SMA20 835 > SMA50 761), RSI 66 not overbought.",
+      "action_reason": "Uptrend (SMA20 839 > SMA50 763), RSI 67 not overbought.",
       "exit_rule": "Exit if SMA20 crosses back below SMA50, or RSI rises above 70 (overbought \u2014 consider booking profit).",
       "history": [
-        {
-          "date": "2026-03-13",
-          "close": 803.71,
-          "sma20": 870.22,
-          "sma50": 902.91
-        },
         {
           "date": "2026-03-16",
           "close": 826.92,
@@ -3277,26 +3271,26 @@
           "close": 869.0,
           "sma20": 834.68,
           "sma50": 760.57
+        },
+        {
+          "date": "2026-12-08",
+          "close": 870.9,
+          "sma20": 838.81,
+          "sma50": 763.24
         }
       ]
     },
     "ICICIBANK.NS": {
-      "sma20": 1615.42,
-      "sma50": 1466.89,
-      "rsi14": 58.77,
-      "macd": 53.33,
-      "macd_signal": 56.26,
+      "sma20": 1620.19,
+      "sma50": 1473.42,
+      "rsi14": 58.83,
+      "macd": 52.3,
+      "macd_signal": 55.47,
       "signal": "Bullish",
       "action": "BUY",
-      "action_reason": "Uptrend (SMA20 1615 > SMA50 1467), RSI 59 not overbought.",
+      "action_reason": "Uptrend (SMA20 1620 > SMA50 1473), RSI 59 not overbought.",
       "exit_rule": "Exit if SMA20 crosses back below SMA50, or RSI rises above 70 (overbought \u2014 consider booking profit).",
       "history": [
-        {
-          "date": "2026-03-13",
-          "close": 1244.31,
-          "sma20": 1349.14,
-          "sma50": 1366.59
-        },
         {
           "date": "2026-03-16",
           "close": 1262.26,
@@ -4370,26 +4364,26 @@
           "close": 1652.2,
           "sma20": 1615.42,
           "sma50": 1466.89
+        },
+        {
+          "date": "2026-12-08",
+          "close": 1666.5,
+          "sma20": 1620.19,
+          "sma50": 1473.42
         }
       ]
     },
     "SBIN.NS": {
-      "sma20": 1114.06,
-      "sma50": 1024.54,
-      "rsi14": 58.55,
-      "macd": 32.26,
-      "macd_signal": 36.97,
+      "sma20": 1119.28,
+      "sma50": 1027.11,
+      "rsi14": 53.3,
+      "macd": 29.82,
+      "macd_signal": 35.54,
       "signal": "Bullish",
       "action": "BUY",
-      "action_reason": "Uptrend (SMA20 1114 > SMA50 1025), RSI 59 not overbought.",
+      "action_reason": "Uptrend (SMA20 1119 > SMA50 1027), RSI 53 not overbought.",
       "exit_rule": "Exit if SMA20 crosses back below SMA50, or RSI rises above 70 (overbought \u2014 consider booking profit).",
       "history": [
-        {
-          "date": "2026-03-13",
-          "close": 1028.46,
-          "sma20": 1150.96,
-          "sma50": 1080.49
-        },
         {
           "date": "2026-03-16",
           "close": 1047.81,
@@ -5463,26 +5457,26 @@
           "close": 1129.8,
           "sma20": 1114.06,
           "sma50": 1024.54
+        },
+        {
+          "date": "2026-12-08",
+          "close": 1123.0,
+          "sma20": 1119.28,
+          "sma50": 1027.11
         }
       ]
     },
     "TCS.NS": {
-      "sma20": 2492.71,
-      "sma50": 2373.17,
-      "rsi14": 66.79,
-      "macd": 53.75,
-      "macd_signal": 46.55,
+      "sma20": 2501.14,
+      "sma50": 2384.94,
+      "rsi14": 66.83,
+      "macd": 59.64,
+      "macd_signal": 49.17,
       "signal": "Bullish",
       "action": "BUY",
-      "action_reason": "Uptrend (SMA20 2493 > SMA50 2373), RSI 67 not overbought.",
+      "action_reason": "Uptrend (SMA20 2501 > SMA50 2385), RSI 67 not overbought.",
       "exit_rule": "Exit if SMA20 crosses back below SMA50, or RSI rises above 70 (overbought \u2014 consider booking profit).",
       "history": [
-        {
-          "date": "2026-03-13",
-          "close": 2352.78,
-          "sma20": 2539.48,
-          "sma50": 2838.46
-        },
         {
           "date": "2026-03-16",
           "close": 2351.51,
@@ -5719,7 +5713,7 @@
         },
         {
           "date": "2026-05-15",
-          "close": 2209.79,
+          "close": 2209.78,
           "sma20": 2373.54,
           "sma50": 2401.39
         },
@@ -6556,26 +6550,26 @@
           "close": 2664.6,
           "sma20": 2492.71,
           "sma50": 2373.17
+        },
+        {
+          "date": "2026-12-08",
+          "close": 2667.1,
+          "sma20": 2501.14,
+          "sma50": 2384.94
         }
       ]
     },
     "BAJFINANCE.NS": {
-      "sma20": 1095.78,
-      "sma50": 1016.7,
-      "rsi14": 46.01,
-      "macd": 18.21,
-      "macd_signal": 24.99,
+      "sma20": 1095.42,
+      "sma50": 1017.45,
+      "rsi14": 42.56,
+      "macd": 16.47,
+      "macd_signal": 23.29,
       "signal": "Bullish",
       "action": "BUY",
-      "action_reason": "Uptrend (SMA20 1096 > SMA50 1017), RSI 46 not overbought.",
+      "action_reason": "Uptrend (SMA20 1095 > SMA50 1017), RSI 43 not overbought.",
       "exit_rule": "Exit if SMA20 crosses back below SMA50, or RSI rises above 70 (overbought \u2014 consider booking profit).",
       "history": [
-        {
-          "date": "2026-03-13",
-          "close": 849.83,
-          "sma20": 970.67,
-          "sma50": 958.41
-        },
         {
           "date": "2026-03-16",
           "close": 872.78,
@@ -7649,26 +7643,26 @@
           "close": 1087.9,
           "sma20": 1095.78,
           "sma50": 1016.7
+        },
+        {
+          "date": "2026-12-08",
+          "close": 1080.5,
+          "sma20": 1095.42,
+          "sma50": 1017.45
         }
       ]
     },
     "LT.NS": {
-      "sma20": 4151.1,
-      "sma50": 3914.59,
-      "rsi14": 50.92,
-      "macd": 56.58,
-      "macd_signal": 72.71,
+      "sma20": 4153.21,
+      "sma50": 3919.2,
+      "rsi14": 50.42,
+      "macd": 54.8,
+      "macd_signal": 69.13,
       "signal": "Bullish",
       "action": "BUY",
-      "action_reason": "Uptrend (SMA20 4151 > SMA50 3915), RSI 51 not overbought.",
+      "action_reason": "Uptrend (SMA20 4153 > SMA50 3919), RSI 50 not overbought.",
       "exit_rule": "Exit if SMA20 crosses back below SMA50, or RSI rises above 70 (overbought \u2014 consider booking profit).",
       "history": [
-        {
-          "date": "2026-03-13",
-          "close": 3405.73,
-          "sma20": 4052.22,
-          "sma50": 3988.73
-        },
         {
           "date": "2026-03-16",
           "close": 3435.84,
@@ -8742,26 +8736,26 @@
           "close": 4150.0,
           "sma20": 4151.1,
           "sma50": 3914.59
+        },
+        {
+          "date": "2026-12-08",
+          "close": 4160.0,
+          "sma20": 4153.21,
+          "sma50": 3919.2
         }
       ]
     },
     "HINDUNILVR.NS": {
-      "sma20": 2076.78,
-      "sma50": 1946.65,
-      "rsi14": 74.1,
-      "macd": 74.8,
-      "macd_signal": 63.13,
+      "sma20": 2090.47,
+      "sma50": 1953.08,
+      "rsi14": 74.94,
+      "macd": 78.62,
+      "macd_signal": 66.23,
       "signal": "Neutral",
       "action": "HOLD",
-      "action_reason": "Uptrend intact but RSI 74 is overbought \u2014 chasing here is riskier.",
+      "action_reason": "Uptrend intact but RSI 75 is overbought \u2014 chasing here is riskier.",
       "exit_rule": "Consider booking partial profit now; full exit if SMA20 crosses below SMA50.",
       "history": [
-        {
-          "date": "2026-03-13",
-          "close": 2118.16,
-          "sma20": 2233.87,
-          "sma50": 2297.89
-        },
         {
           "date": "2026-03-16",
           "close": 2133.56,
@@ -9835,26 +9829,26 @@
           "close": 2227.9,
           "sma20": 2076.78,
           "sma50": 1946.65
+        },
+        {
+          "date": "2026-12-08",
+          "close": 2253.3,
+          "sma20": 2090.47,
+          "sma50": 1953.08
         }
       ]
     },
     "INFY.NS": {
-      "sma20": 1149.34,
-      "sma50": 1098.0,
-      "rsi14": 62.32,
-      "macd": 20.04,
-      "macd_signal": 16.0,
+      "sma20": 1151.72,
+      "sma50": 1102.62,
+      "rsi14": 66.28,
+      "macd": 23.78,
+      "macd_signal": 17.55,
       "signal": "Bullish",
       "action": "BUY",
-      "action_reason": "Uptrend (SMA20 1149 > SMA50 1098), RSI 62 not overbought.",
+      "action_reason": "Uptrend (SMA20 1152 > SMA50 1103), RSI 66 not overbought.",
       "exit_rule": "Exit if SMA20 crosses back below SMA50, or RSI rises above 70 (overbought \u2014 consider booking profit).",
       "history": [
-        {
-          "date": "2026-03-13",
-          "close": 1194.5,
-          "sma20": 1259.14,
-          "sma50": 1424.56
-        },
         {
           "date": "2026-03-16",
           "close": 1195.93,
@@ -10928,26 +10922,26 @@
           "close": 1221.9,
           "sma20": 1149.34,
           "sma50": 1098.0
+        },
+        {
+          "date": "2026-12-08",
+          "close": 1228.9,
+          "sma20": 1151.72,
+          "sma50": 1102.62
         }
       ]
     },
     "SUNPHARMA.NS": {
-      "sma20": 1893.46,
-      "sma50": 1827.3,
-      "rsi14": 56.52,
-      "macd": 23.03,
-      "macd_signal": 25.09,
+      "sma20": 1896.46,
+      "sma50": 1828.4,
+      "rsi14": 56.82,
+      "macd": 23.2,
+      "macd_signal": 24.71,
       "signal": "Bullish",
       "action": "BUY",
-      "action_reason": "Uptrend (SMA20 1893 > SMA50 1827), RSI 57 not overbought.",
+      "action_reason": "Uptrend (SMA20 1896 > SMA50 1828), RSI 57 not overbought.",
       "exit_rule": "Exit if SMA20 crosses back below SMA50, or RSI rises above 70 (overbought \u2014 consider booking profit).",
       "history": [
-        {
-          "date": "2026-03-13",
-          "close": 1796.89,
-          "sma20": 1754.81,
-          "sma50": 1706.46
-        },
         {
           "date": "2026-03-16",
           "close": 1778.54,
@@ -12021,26 +12015,26 @@
           "close": 1915.0,
           "sma20": 1893.46,
           "sma50": 1827.3
+        },
+        {
+          "date": "2026-12-08",
+          "close": 1920.0,
+          "sma20": 1896.46,
+          "sma50": 1828.4
         }
       ]
     },
     "MARUTI.NS": {
-      "sma20": 13399.05,
-      "sma50": 12315.32,
-      "rsi14": 68.96,
-      "macd": 398.29,
-      "macd_signal": 447.63,
+      "sma20": 13442.8,
+      "sma50": 12343.22,
+      "rsi14": 68.73,
+      "macd": 375.49,
+      "macd_signal": 433.2,
       "signal": "Bullish",
       "action": "BUY",
-      "action_reason": "Uptrend (SMA20 13399 > SMA50 12315), RSI 69 not overbought.",
+      "action_reason": "Uptrend (SMA20 13443 > SMA50 12343), RSI 69 not overbought.",
       "exit_rule": "Exit if SMA20 crosses back below SMA50, or RSI rises above 70 (overbought \u2014 consider booking profit).",
       "history": [
-        {
-          "date": "2026-03-13",
-          "close": 12465.81,
-          "sma20": 14318.35,
-          "sma50": 15087.28
-        },
         {
           "date": "2026-03-16",
           "close": 12630.15,
@@ -13114,26 +13108,26 @@
           "close": 13591.0,
           "sma20": 13399.05,
           "sma50": 12315.32
+        },
+        {
+          "date": "2026-12-08",
+          "close": 13625.0,
+          "sma20": 13442.8,
+          "sma50": 12343.22
         }
       ]
     },
     "TITAN.NS": {
-      "sma20": 4754.12,
-      "sma50": 4615.27,
-      "rsi14": 35.9,
-      "macd": -7.88,
-      "macd_signal": 10.13,
+      "sma20": 4745.56,
+      "sma50": 4614.25,
+      "rsi14": 46.09,
+      "macd": 5.8,
+      "macd_signal": 9.26,
       "signal": "Bullish",
       "action": "BUY",
-      "action_reason": "Uptrend (SMA20 4754 > SMA50 4615), RSI 36 not overbought.",
+      "action_reason": "Uptrend (SMA20 4746 > SMA50 4614), RSI 46 not overbought.",
       "exit_rule": "Exit if SMA20 crosses back below SMA50, or RSI rises above 70 (overbought \u2014 consider booking profit).",
       "history": [
-        {
-          "date": "2026-03-13",
-          "close": 4059.88,
-          "sma20": 4214.13,
-          "sma50": 4153.79
-        },
         {
           "date": "2026-03-16",
           "close": 4077.42,
@@ -14207,26 +14201,26 @@
           "close": 4668.4,
           "sma20": 4754.12,
           "sma50": 4615.27
+        },
+        {
+          "date": "2026-12-08",
+          "close": 4828.7,
+          "sma20": 4745.56,
+          "sma50": 4614.25
         }
       ]
     },
     "M&M.NS": {
-      "sma20": 3417.82,
-      "sma50": 3103.5,
-      "rsi14": 52.51,
-      "macd": 86.38,
-      "macd_signal": 110.94,
+      "sma20": 3423.62,
+      "sma50": 3110.86,
+      "rsi14": 50.36,
+      "macd": 79.89,
+      "macd_signal": 104.73,
       "signal": "Bullish",
       "action": "BUY",
-      "action_reason": "Uptrend (SMA20 3418 > SMA50 3103), RSI 53 not overbought.",
+      "action_reason": "Uptrend (SMA20 3424 > SMA50 3111), RSI 50 not overbought.",
       "exit_rule": "Exit if SMA20 crosses back below SMA50, or RSI rises above 70 (overbought \u2014 consider booking profit).",
       "history": [
-        {
-          "date": "2026-03-13",
-          "close": 2900.64,
-          "sma20": 3317.75,
-          "sma50": 3472.63
-        },
         {
           "date": "2026-03-16",
           "close": 3004.55,
@@ -15300,26 +15294,26 @@
           "close": 3370.0,
           "sma20": 3417.82,
           "sma50": 3103.5
+        },
+        {
+          "date": "2026-12-08",
+          "close": 3403.2,
+          "sma20": 3423.62,
+          "sma50": 3110.86
         }
       ]
     },
     "ADANIENT.NS": {
-      "sma20": 2671.91,
-      "sma50": 2689.89,
-      "rsi14": 42.3,
-      "macd": -22.73,
-      "macd_signal": -17.59,
-      "signal": "Bearish",
+      "sma20": 2662.96,
+      "sma50": 2681.36,
+      "rsi14": 14.86,
+      "macd": -26.63,
+      "macd_signal": -19.4,
+      "signal": "Neutral",
       "action": "SELL",
-      "action_reason": "Downtrend (SMA20 2672 < SMA50 2690).",
+      "action_reason": "Downtrend (SMA20 2663 < SMA50 2681) , RSI oversold at 15.",
       "exit_rule": "Re-entry candidate once SMA20 crosses back above SMA50.",
       "history": [
-        {
-          "date": "2026-03-13",
-          "close": 1960.22,
-          "sma20": 2116.07,
-          "sma50": 2135.74
-        },
         {
           "date": "2026-03-16",
           "close": 1977.12,
@@ -16393,26 +16387,26 @@
           "close": 2613.9,
           "sma20": 2671.91,
           "sma50": 2689.89
+        },
+        {
+          "date": "2026-12-08",
+          "close": 2566.8,
+          "sma20": 2662.96,
+          "sma50": 2681.36
         }
       ]
     },
     "KOTAKBANK.NS": {
-      "sma20": 503.67,
-      "sma50": 463.18,
-      "rsi14": 64.3,
-      "macd": 17.28,
-      "macd_signal": 17.21,
+      "sma20": 505.61,
+      "sma50": 465.29,
+      "rsi14": 60.87,
+      "macd": 16.52,
+      "macd_signal": 17.07,
       "signal": "Bullish",
       "action": "BUY",
-      "action_reason": "Uptrend (SMA20 504 > SMA50 463), RSI 64 not overbought.",
+      "action_reason": "Uptrend (SMA20 506 > SMA50 465), RSI 61 not overbought.",
       "exit_rule": "Exit if SMA20 crosses back below SMA50, or RSI rises above 70 (overbought \u2014 consider booking profit).",
       "history": [
-        {
-          "date": "2026-03-13",
-          "close": 366.22,
-          "sma20": 408.54,
-          "sma50": 416.74
-        },
         {
           "date": "2026-03-16",
           "close": 369.21,
@@ -17486,26 +17480,26 @@
           "close": 522.4,
           "sma20": 503.67,
           "sma50": 463.18
+        },
+        {
+          "date": "2026-12-08",
+          "close": 518.8,
+          "sma20": 505.61,
+          "sma50": 465.29
         }
       ]
     },
     "ADANIPORTS.NS": {
-      "sma20": 1909.5,
-      "sma50": 1833.64,
-      "rsi14": 56.93,
-      "macd": 20.34,
-      "macd_signal": 24.19,
+      "sma20": 1908.02,
+      "sma50": 1835.63,
+      "rsi14": 47.58,
+      "macd": 19.11,
+      "macd_signal": 23.18,
       "signal": "Bullish",
       "action": "BUY",
-      "action_reason": "Uptrend (SMA20 1909 > SMA50 1834), RSI 57 not overbought.",
+      "action_reason": "Uptrend (SMA20 1908 > SMA50 1836), RSI 48 not overbought.",
       "exit_rule": "Exit if SMA20 crosses back below SMA50, or RSI rises above 70 (overbought \u2014 consider booking profit).",
       "history": [
-        {
-          "date": "2026-03-13",
-          "close": 1357.48,
-          "sma20": 1483.99,
-          "sma50": 1464.9
-        },
         {
           "date": "2026-03-16",
           "close": 1368.13,
@@ -18579,1119 +18573,26 @@
           "close": 1922.5,
           "sma20": 1909.5,
           "sma50": 1833.64
-        }
-      ]
-    },
-    "AXISBANK.NS": {
-      "sma20": 1382.58,
-      "sma50": 1293.33,
-      "rsi14": 67.11,
-      "macd": 42.0,
-      "macd_signal": 39.39,
-      "signal": "Bullish",
-      "action": "BUY",
-      "action_reason": "Uptrend (SMA20 1383 > SMA50 1293), RSI 67 not overbought.",
-      "exit_rule": "Exit if SMA20 crosses back below SMA50, or RSI rises above 70 (overbought \u2014 consider booking profit).",
-      "history": [
-        {
-          "date": "2026-03-13",
-          "close": 1196.38,
-          "sma20": 1338.24,
-          "sma50": 1320.2
-        },
-        {
-          "date": "2026-03-16",
-          "close": 1213.76,
-          "sma20": 1332.37,
-          "sma50": 1319.01
-        },
-        {
-          "date": "2026-03-17",
-          "close": 1227.15,
-          "sma20": 1325.86,
-          "sma50": 1318.24
-        },
-        {
-          "date": "2026-03-18",
-          "close": 1252.23,
-          "sma20": 1320.67,
-          "sma50": 1317.58
-        },
-        {
-          "date": "2026-03-19",
-          "close": 1206.07,
-          "sma20": 1312.17,
-          "sma50": 1315.85
-        },
-        {
-          "date": "2026-03-20",
-          "close": 1202.97,
-          "sma20": 1304.54,
-          "sma50": 1314.02
-        },
-        {
-          "date": "2026-03-23",
-          "close": 1169.7,
-          "sma20": 1294.67,
-          "sma50": 1311.7
-        },
-        {
-          "date": "2026-03-24",
-          "close": 1191.78,
-          "sma20": 1284.97,
-          "sma50": 1310.11
-        },
-        {
-          "date": "2026-03-25",
-          "close": 1221.16,
-          "sma20": 1276.71,
-          "sma50": 1309.07
-        },
-        {
-          "date": "2026-03-27",
-          "close": 1204.27,
-          "sma20": 1266.82,
-          "sma50": 1307.94
-        },
-        {
-          "date": "2026-03-30",
-          "close": 1160.41,
-          "sma20": 1255.12,
-          "sma50": 1305.19
-        },
-        {
-          "date": "2026-04-01",
-          "close": 1192.18,
-          "sma20": 1245.59,
-          "sma50": 1303.08
-        },
-        {
-          "date": "2026-04-02",
-          "close": 1196.98,
-          "sma20": 1236.88,
-          "sma50": 1301.15
-        },
-        {
-          "date": "2026-04-06",
-          "close": 1244.34,
-          "sma20": 1231.58,
-          "sma50": 1299.91
-        },
-        {
-          "date": "2026-04-07",
-          "close": 1249.14,
-          "sma20": 1226.63,
-          "sma50": 1299.04
-        },
-        {
-          "date": "2026-04-08",
-          "close": 1331.97,
-          "sma20": 1227.49,
-          "sma50": 1300.0
-        },
-        {
-          "date": "2026-04-09",
-          "close": 1317.48,
-          "sma20": 1229.0,
-          "sma50": 1300.48
-        },
-        {
-          "date": "2026-04-10",
-          "close": 1349.76,
-          "sma20": 1230.81,
-          "sma50": 1302.33
-        },
-        {
-          "date": "2026-04-13",
-          "close": 1352.56,
-          "sma20": 1235.69,
-          "sma50": 1303.09
-        },
-        {
-          "date": "2026-04-15",
-          "close": 1354.46,
-          "sma20": 1241.74,
-          "sma50": 1303.8
-        },
-        {
-          "date": "2026-04-16",
-          "close": 1348.56,
-          "sma20": 1249.35,
-          "sma50": 1303.52
-        },
-        {
-          "date": "2026-04-17",
-          "close": 1358.05,
-          "sma20": 1256.56,
-          "sma50": 1303.29
-        },
-        {
-          "date": "2026-04-20",
-          "close": 1353.66,
-          "sma20": 1262.89,
-          "sma50": 1304.15
-        },
-        {
-          "date": "2026-04-21",
-          "close": 1376.64,
-          "sma20": 1269.11,
-          "sma50": 1304.58
-        },
-        {
-          "date": "2026-04-22",
-          "close": 1378.54,
-          "sma20": 1277.73,
-          "sma50": 1305.4
-        },
-        {
-          "date": "2026-04-23",
-          "close": 1368.54,
-          "sma20": 1286.01,
-          "sma50": 1306.18
-        },
-        {
-          "date": "2026-04-24",
-          "close": 1364.85,
-          "sma20": 1295.77,
-          "sma50": 1306.67
-        },
-        {
-          "date": "2026-04-27",
-          "close": 1323.18,
-          "sma20": 1302.34,
-          "sma50": 1306.32
-        },
-        {
-          "date": "2026-04-28",
-          "close": 1288.01,
-          "sma20": 1305.68,
-          "sma50": 1304.97
-        },
-        {
-          "date": "2026-04-29",
-          "close": 1295.4,
-          "sma20": 1310.23,
-          "sma50": 1303.95
-        },
-        {
-          "date": "2026-04-30",
-          "close": 1267.32,
-          "sma20": 1315.58,
-          "sma50": 1302.52
-        },
-        {
-          "date": "2026-05-04",
-          "close": 1274.12,
-          "sma20": 1319.68,
-          "sma50": 1301.38
-        },
-        {
-          "date": "2026-05-05",
-          "close": 1258.73,
-          "sma20": 1322.76,
-          "sma50": 1299.41
-        },
-        {
-          "date": "2026-05-06",
-          "close": 1293.2,
-          "sma20": 1325.21,
-          "sma50": 1298.15
-        },
-        {
-          "date": "2026-05-07",
-          "close": 1291.7,
-          "sma20": 1327.34,
-          "sma50": 1296.46
-        },
-        {
-          "date": "2026-05-08",
-          "close": 1267.32,
-          "sma20": 1324.1,
-          "sma50": 1294.7
-        },
-        {
-          "date": "2026-05-11",
-          "close": 1271.32,
-          "sma20": 1321.8,
-          "sma50": 1292.78
-        },
-        {
-          "date": "2026-05-12",
-          "close": 1259.13,
-          "sma20": 1317.26,
-          "sma50": 1290.25
-        },
-        {
-          "date": "2026-05-13",
-          "close": 1254.73,
-          "sma20": 1312.37,
-          "sma50": 1287.61
-        },
-        {
-          "date": "2026-05-14",
-          "close": 1253.63,
-          "sma20": 1307.33,
-          "sma50": 1284.65
-        },
-        {
-          "date": "2026-05-15",
-          "close": 1243.84,
-          "sma20": 1302.1,
-          "sma50": 1281.64
-        },
-        {
-          "date": "2026-05-18",
-          "close": 1236.95,
-          "sma20": 1296.04,
-          "sma50": 1278.72
-        },
-        {
-          "date": "2026-05-19",
-          "close": 1237.35,
-          "sma20": 1290.22,
-          "sma50": 1276.04
-        },
-        {
-          "date": "2026-05-20",
-          "close": 1248.84,
-          "sma20": 1283.83,
-          "sma50": 1274.01
-        },
-        {
-          "date": "2026-05-21",
-          "close": 1252.33,
-          "sma20": 1277.52,
-          "sma50": 1272.1
-        },
-        {
-          "date": "2026-05-22",
-          "close": 1284.41,
-          "sma20": 1273.32,
-          "sma50": 1271.49
-        },
-        {
-          "date": "2026-05-25",
-          "close": 1310.19,
-          "sma20": 1270.59,
-          "sma50": 1271.95
-        },
-        {
-          "date": "2026-05-26",
-          "close": 1298.3,
-          "sma20": 1269.34,
-          "sma50": 1271.64
-        },
-        {
-          "date": "2026-05-27",
-          "close": 1303.09,
-          "sma20": 1270.1,
-          "sma50": 1272.6
-        },
-        {
-          "date": "2026-05-29",
-          "close": 1285.61,
-          "sma20": 1269.61,
-          "sma50": 1273.65
-        },
-        {
-          "date": "2026-06-01",
-          "close": 1274.92,
-          "sma20": 1269.99,
-          "sma50": 1275.22
-        },
-        {
-          "date": "2026-06-02",
-          "close": 1250.14,
-          "sma20": 1268.79,
-          "sma50": 1275.94
-        },
-        {
-          "date": "2026-06-03",
-          "close": 1254.23,
-          "sma20": 1268.56,
-          "sma50": 1276.49
-        },
-        {
-          "date": "2026-06-04",
-          "close": 1252.33,
-          "sma20": 1266.52,
-          "sma50": 1276.49
-        },
-        {
-          "date": "2026-06-05",
-          "close": 1271.32,
-          "sma20": 1265.5,
-          "sma50": 1277.79
-        },
-        {
-          "date": "2026-06-08",
-          "close": 1267.12,
-          "sma20": 1265.49,
-          "sma50": 1279.08
-        },
-        {
-          "date": "2026-06-09",
-          "close": 1291.4,
-          "sma20": 1266.49,
-          "sma50": 1281.51
-        },
-        {
-          "date": "2026-06-10",
-          "close": 1313.49,
-          "sma20": 1269.21,
-          "sma50": 1283.94
-        },
-        {
-          "date": "2026-06-11",
-          "close": 1316.28,
-          "sma20": 1272.29,
-          "sma50": 1285.85
-        },
-        {
-          "date": "2026-06-12",
-          "close": 1355.25,
-          "sma20": 1277.37,
-          "sma50": 1288.87
-        },
-        {
-          "date": "2026-06-15",
-          "close": 1367.25,
-          "sma20": 1283.54,
-          "sma50": 1293.0
-        },
-        {
-          "date": "2026-06-16",
-          "close": 1364.65,
-          "sma20": 1289.93,
-          "sma50": 1296.45
-        },
-        {
-          "date": "2026-06-17",
-          "close": 1349.86,
-          "sma20": 1295.55,
-          "sma50": 1299.51
-        },
-        {
-          "date": "2026-06-18",
-          "close": 1359.05,
-          "sma20": 1301.06,
-          "sma50": 1301.8
-        },
-        {
-          "date": "2026-06-19",
-          "close": 1356.85,
-          "sma20": 1306.29,
-          "sma50": 1303.96
-        },
-        {
-          "date": "2026-06-22",
-          "close": 1357.55,
-          "sma20": 1309.94,
-          "sma50": 1304.47
-        },
-        {
-          "date": "2026-06-23",
-          "close": 1362.45,
-          "sma20": 1312.56,
-          "sma50": 1305.37
-        },
-        {
-          "date": "2026-06-24",
-          "close": 1383.43,
-          "sma20": 1316.81,
-          "sma50": 1306.04
-        },
-        {
-          "date": "2026-06-25",
-          "close": 1376.14,
-          "sma20": 1320.47,
-          "sma50": 1306.51
-        },
-        {
-          "date": "2026-06-29",
-          "close": 1355.75,
-          "sma20": 1323.97,
-          "sma50": 1306.54
-        },
-        {
-          "date": "2026-06-30",
-          "close": 1344.66,
-          "sma20": 1327.46,
-          "sma50": 1306.46
-        },
-        {
-          "date": "2026-07-01",
-          "close": 1367.65,
-          "sma20": 1333.34,
-          "sma50": 1306.65
-        },
-        {
-          "date": "2026-07-02",
-          "close": 1361.55,
-          "sma20": 1338.7,
-          "sma50": 1306.81
-        },
-        {
-          "date": "2026-07-03",
-          "close": 1341.07,
-          "sma20": 1343.14,
-          "sma50": 1306.1
-        },
-        {
-          "date": "2026-07-06",
-          "close": 1338.57,
-          "sma20": 1346.5,
-          "sma50": 1305.3
-        },
-        {
-          "date": "2026-07-07",
-          "close": 1339.97,
-          "sma20": 1350.14,
-          "sma50": 1304.73
-        },
-        {
-          "date": "2026-07-08",
-          "close": 1308.49,
-          "sma20": 1351.0,
-          "sma50": 1303.6
-        },
-        {
-          "date": "2026-07-09",
-          "close": 1296.6,
-          "sma20": 1350.15,
-          "sma50": 1303.07
-        },
-        {
-          "date": "2026-07-10",
-          "close": 1323.7,
-          "sma20": 1350.52,
-          "sma50": 1303.78
-        },
-        {
-          "date": "2026-07-13",
-          "close": 1319.4,
-          "sma20": 1348.73,
-          "sma50": 1304.26
-        },
-        {
-          "date": "2026-07-14",
-          "close": 1317.6,
-          "sma20": 1346.25,
-          "sma50": 1305.27
-        },
-        {
-          "date": "2026-07-15",
-          "close": 1312.3,
-          "sma20": 1343.63,
-          "sma50": 1306.03
-        },
-        {
-          "date": "2026-07-16",
-          "close": 1307.6,
-          "sma20": 1341.52,
-          "sma50": 1307.01
-        },
-        {
-          "date": "2026-07-17",
-          "close": 1328.5,
-          "sma20": 1339.99,
-          "sma50": 1307.72
-        },
-        {
-          "date": "2026-07-20",
-          "close": 1256.0,
-          "sma20": 1334.95,
-          "sma50": 1307.0
-        },
-        {
-          "date": "2026-07-21",
-          "close": 1258.2,
-          "sma20": 1329.98,
-          "sma50": 1306.82
-        },
-        {
-          "date": "2026-07-22",
-          "close": 1238.4,
-          "sma20": 1323.78,
-          "sma50": 1306.16
-        },
-        {
-          "date": "2026-07-23",
-          "close": 1223.0,
-          "sma20": 1315.76,
-          "sma50": 1305.44
-        },
-        {
-          "date": "2026-07-24",
-          "close": 1227.3,
-          "sma20": 1308.32,
-          "sma50": 1304.89
-        },
-        {
-          "date": "2026-07-27",
-          "close": 1227.5,
-          "sma20": 1301.9,
-          "sma50": 1304.37
-        },
-        {
-          "date": "2026-07-28",
-          "close": 1223.5,
-          "sma20": 1295.84,
-          "sma50": 1303.96
-        },
-        {
-          "date": "2026-07-29",
-          "close": 1235.4,
-          "sma20": 1289.23,
-          "sma50": 1303.93
-        },
-        {
-          "date": "2026-07-30",
-          "close": 1228.9,
-          "sma20": 1282.6,
-          "sma50": 1303.76
-        },
-        {
-          "date": "2026-07-31",
-          "close": 1229.5,
-          "sma20": 1277.02,
-          "sma50": 1303.38
-        },
-        {
-          "date": "2026-08-03",
-          "close": 1272.0,
-          "sma20": 1273.69,
-          "sma50": 1303.77
-        },
-        {
-          "date": "2026-08-04",
-          "close": 1261.8,
-          "sma20": 1269.78,
-          "sma50": 1303.32
-        },
-        {
-          "date": "2026-08-05",
-          "close": 1253.9,
-          "sma20": 1267.06,
-          "sma50": 1302.19
-        },
-        {
-          "date": "2026-08-06",
-          "close": 1256.0,
-          "sma20": 1265.03,
-          "sma50": 1301.34
-        },
-        {
-          "date": "2026-08-07",
-          "close": 1238.0,
-          "sma20": 1260.74,
-          "sma50": 1300.04
-        },
-        {
-          "date": "2026-08-10",
-          "close": 1247.3,
-          "sma20": 1257.14,
-          "sma50": 1299.28
-        },
-        {
-          "date": "2026-08-11",
-          "close": 1229.8,
-          "sma20": 1252.75,
-          "sma50": 1298.37
-        },
-        {
-          "date": "2026-08-12",
-          "close": 1230.0,
-          "sma20": 1248.63,
-          "sma50": 1297.97
-        },
-        {
-          "date": "2026-08-13",
-          "close": 1221.8,
-          "sma20": 1244.34,
-          "sma50": 1297.32
-        },
-        {
-          "date": "2026-08-14",
-          "close": 1217.4,
-          "sma20": 1238.79,
-          "sma50": 1296.62
-        },
-        {
-          "date": "2026-08-17",
-          "close": 1227.3,
-          "sma20": 1237.35,
-          "sma50": 1295.74
-        },
-        {
-          "date": "2026-08-18",
-          "close": 1243.0,
-          "sma20": 1236.59,
-          "sma50": 1295.26
-        },
-        {
-          "date": "2026-08-19",
-          "close": 1235.0,
-          "sma20": 1236.42,
-          "sma50": 1294.13
-        },
-        {
-          "date": "2026-08-20",
-          "close": 1251.0,
-          "sma20": 1237.82,
-          "sma50": 1292.88
-        },
-        {
-          "date": "2026-08-21",
-          "close": 1245.8,
-          "sma20": 1238.75,
-          "sma50": 1291.47
-        },
-        {
-          "date": "2026-08-24",
-          "close": 1236.0,
-          "sma20": 1239.17,
-          "sma50": 1289.09
-        },
-        {
-          "date": "2026-08-25",
-          "close": 1235.0,
-          "sma20": 1239.75,
-          "sma50": 1286.44
-        },
-        {
-          "date": "2026-08-26",
-          "close": 1255.0,
-          "sma20": 1240.73,
-          "sma50": 1284.25
-        },
-        {
-          "date": "2026-08-27",
-          "close": 1256.0,
-          "sma20": 1242.08,
-          "sma50": 1282.37
-        },
-        {
-          "date": "2026-08-28",
-          "close": 1265.0,
-          "sma20": 1243.86,
-          "sma50": 1280.49
-        },
-        {
-          "date": "2026-08-31",
-          "close": 1300.0,
-          "sma20": 1245.26,
-          "sma50": 1279.36
-        },
-        {
-          "date": "2026-09-01",
-          "close": 1258.0,
-          "sma20": 1245.07,
-          "sma50": 1277.36
-        },
-        {
-          "date": "2026-09-02",
-          "close": 1253.9,
-          "sma20": 1245.07,
-          "sma50": 1275.19
-        },
-        {
-          "date": "2026-09-03",
-          "close": 1267.0,
-          "sma20": 1245.62,
-          "sma50": 1272.86
-        },
-        {
-          "date": "2026-09-04",
-          "close": 1273.0,
-          "sma20": 1247.37,
-          "sma50": 1270.8
-        },
-        {
-          "date": "2026-09-07",
-          "close": 1266.0,
-          "sma20": 1248.3,
-          "sma50": 1269.01
-        },
-        {
-          "date": "2026-09-08",
-          "close": 1244.9,
-          "sma20": 1249.06,
-          "sma50": 1267.01
-        },
-        {
-          "date": "2026-09-09",
-          "close": 1238.5,
-          "sma20": 1249.48,
-          "sma50": 1264.43
-        },
-        {
-          "date": "2026-09-10",
-          "close": 1246.0,
-          "sma20": 1250.69,
-          "sma50": 1262.12
-        },
-        {
-          "date": "2026-09-11",
-          "close": 1246.0,
-          "sma20": 1252.12,
-          "sma50": 1260.22
-        },
-        {
-          "date": "2026-09-15",
-          "close": 1222.9,
-          "sma20": 1251.9,
-          "sma50": 1257.9
-        },
-        {
-          "date": "2026-09-16",
-          "close": 1241.0,
-          "sma20": 1251.8,
-          "sma50": 1255.92
-        },
-        {
-          "date": "2026-09-17",
-          "close": 1240.0,
-          "sma20": 1252.05,
-          "sma50": 1254.55
-        },
-        {
-          "date": "2026-09-18",
-          "close": 1257.0,
-          "sma20": 1252.35,
-          "sma50": 1253.76
-        },
-        {
-          "date": "2026-09-21",
-          "close": 1250.0,
-          "sma20": 1252.56,
-          "sma50": 1252.29
-        },
-        {
-          "date": "2026-09-22",
-          "close": 1242.7,
-          "sma20": 1252.9,
-          "sma50": 1250.75
-        },
-        {
-          "date": "2026-09-23",
-          "close": 1243.2,
-          "sma20": 1253.3,
-          "sma50": 1249.27
-        },
-        {
-          "date": "2026-09-24",
-          "close": 1186.5,
-          "sma20": 1249.88,
-          "sma50": 1246.75
-        },
-        {
-          "date": "2026-09-25",
-          "close": 1222.4,
-          "sma20": 1248.2,
-          "sma50": 1245.05
-        },
-        {
-          "date": "2026-09-28",
-          "close": 1209.9,
-          "sma20": 1245.45,
-          "sma50": 1242.67
-        },
-        {
-          "date": "2026-09-29",
-          "close": 1212.1,
-          "sma20": 1241.05,
-          "sma50": 1241.8
-        },
-        {
-          "date": "2026-09-30",
-          "close": 1226.0,
-          "sma20": 1239.45,
-          "sma50": 1241.15
-        },
-        {
-          "date": "2026-10-01",
-          "close": 1217.1,
-          "sma20": 1237.61,
-          "sma50": 1240.73
-        },
-        {
-          "date": "2026-10-05",
-          "close": 1222.2,
-          "sma20": 1235.37,
-          "sma50": 1240.71
-        },
-        {
-          "date": "2026-10-06",
-          "close": 1248.0,
-          "sma20": 1234.12,
-          "sma50": 1241.12
-        },
-        {
-          "date": "2026-10-07",
-          "close": 1242.5,
-          "sma20": 1232.94,
-          "sma50": 1241.42
-        },
-        {
-          "date": "2026-10-08",
-          "close": 1245.0,
-          "sma20": 1232.95,
-          "sma50": 1241.85
-        },
-        {
-          "date": "2026-10-09",
-          "close": 1259.1,
-          "sma20": 1233.98,
-          "sma50": 1242.33
-        },
-        {
-          "date": "2026-10-12",
-          "close": 1253.0,
-          "sma20": 1234.33,
-          "sma50": 1242.81
-        },
-        {
-          "date": "2026-10-13",
-          "close": 1268.4,
-          "sma20": 1235.45,
-          "sma50": 1243.59
-        },
-        {
-          "date": "2026-10-14",
-          "close": 1264.6,
-          "sma20": 1237.53,
-          "sma50": 1243.44
-        },
-        {
-          "date": "2026-10-15",
-          "close": 1288.0,
-          "sma20": 1239.88,
-          "sma50": 1243.96
-        },
-        {
-          "date": "2026-10-16",
-          "close": 1290.0,
-          "sma20": 1242.38,
-          "sma50": 1244.69
-        },
-        {
-          "date": "2026-10-19",
-          "close": 1236.0,
-          "sma20": 1241.33,
-          "sma50": 1244.29
-        },
-        {
-          "date": "2026-10-21",
-          "close": 1210.0,
-          "sma20": 1239.33,
-          "sma50": 1243.73
-        },
-        {
-          "date": "2026-10-22",
-          "close": 1212.0,
-          "sma20": 1237.8,
-          "sma50": 1243.02
-        },
-        {
-          "date": "2026-10-23",
-          "close": 1217.5,
-          "sma20": 1236.51,
-          "sma50": 1242.77
-        },
-        {
-          "date": "2026-10-26",
-          "close": 1220.0,
-          "sma20": 1238.19,
-          "sma50": 1242.57
-        },
-        {
-          "date": "2026-10-27",
-          "close": 1205.7,
-          "sma20": 1237.35,
-          "sma50": 1242.25
-        },
-        {
-          "date": "2026-10-28",
-          "close": 1220.0,
-          "sma20": 1237.86,
-          "sma50": 1242.3
-        },
-        {
-          "date": "2026-10-29",
-          "close": 1225.0,
-          "sma20": 1238.5,
-          "sma50": 1242.26
-        },
-        {
-          "date": "2026-10-30",
-          "close": 1217.0,
-          "sma20": 1238.05,
-          "sma50": 1241.74
-        },
-        {
-          "date": "2026-11-02",
-          "close": 1209.0,
-          "sma20": 1237.65,
-          "sma50": 1241.22
-        },
-        {
-          "date": "2026-11-03",
-          "close": 1232.7,
-          "sma20": 1238.17,
-          "sma50": 1240.85
-        },
-        {
-          "date": "2026-11-04",
-          "close": 1232.0,
-          "sma20": 1237.37,
-          "sma50": 1240.58
-        },
-        {
-          "date": "2026-11-05",
-          "close": 1280.0,
-          "sma20": 1239.25,
-          "sma50": 1241.46
-        },
-        {
-          "date": "2026-11-06",
-          "close": 1322.9,
-          "sma20": 1243.14,
-          "sma50": 1243.21
-        },
-        {
-          "date": "2026-11-09",
-          "close": 1310.7,
-          "sma20": 1245.72,
-          "sma50": 1244.33
-        },
-        {
-          "date": "2026-11-11",
-          "close": 1336.4,
-          "sma20": 1249.89,
-          "sma50": 1245.94
-        },
-        {
-          "date": "2026-11-12",
-          "close": 1342.9,
-          "sma20": 1253.62,
-          "sma50": 1247.49
-        },
-        {
-          "date": "2026-11-13",
-          "close": 1331.0,
-          "sma20": 1256.94,
-          "sma50": 1248.11
-        },
-        {
-          "date": "2026-11-16",
-          "close": 1342.4,
-          "sma20": 1259.66,
-          "sma50": 1249.8
-        },
-        {
-          "date": "2026-11-17",
-          "close": 1369.0,
-          "sma20": 1263.61,
-          "sma50": 1252.1
-        },
-        {
-          "date": "2026-11-18",
-          "close": 1360.0,
-          "sma20": 1269.81,
-          "sma50": 1253.96
-        },
-        {
-          "date": "2026-11-19",
-          "close": 1380.8,
-          "sma20": 1278.35,
-          "sma50": 1256.12
-        },
-        {
-          "date": "2026-11-20",
-          "close": 1446.0,
-          "sma20": 1290.05,
-          "sma50": 1259.72
-        },
-        {
-          "date": "2026-11-23",
-          "close": 1388.6,
-          "sma20": 1298.6,
-          "sma50": 1262.59
-        },
-        {
-          "date": "2026-11-25",
-          "close": 1418.1,
-          "sma20": 1308.51,
-          "sma50": 1266.19
-        },
-        {
-          "date": "2026-11-26",
-          "close": 1408.0,
-          "sma20": 1318.62,
-          "sma50": 1269.43
-        },
-        {
-          "date": "2026-11-27",
-          "close": 1380.1,
-          "sma20": 1326.63,
-          "sma50": 1272.11
-        },
-        {
-          "date": "2026-11-30",
-          "close": 1391.0,
-          "sma20": 1334.93,
-          "sma50": 1275.47
-        },
-        {
-          "date": "2026-12-01",
-          "close": 1410.4,
-          "sma20": 1344.6,
-          "sma50": 1278.86
-        },
-        {
-          "date": "2026-12-02",
-          "close": 1408.8,
-          "sma20": 1354.59,
-          "sma50": 1282.23
-        },
-        {
-          "date": "2026-12-03",
-          "close": 1407.5,
-          "sma20": 1363.33,
-          "sma50": 1285.24
-        },
-        {
-          "date": "2026-12-04",
-          "close": 1443.0,
-          "sma20": 1373.88,
-          "sma50": 1289.1
         },
         {
-          "date": "2026-12-07",
-          "close": 1454.0,
-          "sma20": 1382.58,
-          "sma50": 1293.33
+          "date": "2026-12-08",
+          "close": 1907.1,
+          "sma20": 1908.02,
+          "sma50": 1835.63
         }
       ]
     },
     "HCLTECH.NS": {
-      "sma20": 1399.64,
-      "sma50": 1351.0,
-      "rsi14": 64.73,
-      "macd": 22.69,
-      "macd_signal": 16.64,
-      "signal": "Bullish",
-      "action": "BUY",
-      "action_reason": "Uptrend (SMA20 1400 > SMA50 1351), RSI 65 not overbought.",
-      "exit_rule": "Exit if SMA20 crosses back below SMA50, or RSI rises above 70 (overbought \u2014 consider booking profit).",
+      "sma20": 1405.39,
+      "sma50": 1357.19,
+      "rsi14": 72.32,
+      "macd": 31.66,
+      "macd_signal": 19.64,
+      "signal": "Neutral",
+      "action": "HOLD",
+      "action_reason": "Uptrend intact but RSI 72 is overbought \u2014 chasing here is riskier.",
+      "exit_rule": "Consider booking partial profit now; full exit if SMA20 crosses below SMA50.",
       "history": [
-        {
-          "date": "2026-03-13",
-          "close": 1276.0,
-          "sma20": 1341.06,
-          "sma50": 1488.67
-        },
         {
           "date": "2026-03-16",
           "close": 1279.08,
@@ -20765,26 +19666,26 @@
           "close": 1512.0,
           "sma20": 1399.64,
           "sma50": 1351.0
+        },
+        {
+          "date": "2026-12-08",
+          "close": 1555.0,
+          "sma20": 1405.39,
+          "sma50": 1357.19
         }
       ]
     },
     "ITC.NS": {
-      "sma20": 297.55,
-      "sma50": 277.73,
-      "rsi14": 59.59,
-      "macd": 8.24,
-      "macd_signal": 9.03,
+      "sma20": 298.48,
+      "sma50": 278.36,
+      "rsi14": 58.52,
+      "macd": 7.66,
+      "macd_signal": 8.76,
       "signal": "Bullish",
       "action": "BUY",
-      "action_reason": "Uptrend (SMA20 298 > SMA50 278), RSI 60 not overbought.",
+      "action_reason": "Uptrend (SMA20 298 > SMA50 278), RSI 59 not overbought.",
       "exit_rule": "Exit if SMA20 crosses back below SMA50, or RSI rises above 70 (overbought \u2014 consider booking profit).",
       "history": [
-        {
-          "date": "2026-03-13",
-          "close": 293.46,
-          "sma20": 307.66,
-          "sma50": 312.2
-        },
         {
           "date": "2026-03-16",
           "close": 300.07,
@@ -21858,6 +20759,12 @@
           "close": 304.5,
           "sma20": 297.55,
           "sma50": 277.73
+        },
+        {
+          "date": "2026-12-08",
+          "close": 301.8,
+          "sma20": 298.48,
+          "sma50": 278.36
         }
       ]
     }

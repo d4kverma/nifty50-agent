@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-08T21:53:43+00:00",
+  "updated": "2026-12-10T00:46:47+00:00",
   "news": {
     "RELIANCE.NS": [
       {
@@ -99,6 +99,12 @@
     ],
     "ICICIBANK.NS": [
       {
+        "title": "Asian Equities Traded in the US as American Depositary Receipts Edge Higher in Wednesday Trading",
+        "publisher": "MT Newswires",
+        "url": "https://finance.yahoo.com/markets/world-indices/articles/asian-equities-traded-us-american-153840509.html",
+        "published": "2026-12-09T15:38:40Z"
+      },
+      {
         "title": "Asian Equities Traded in the US as American Depositary Receipts Edge Lower in Tuesday Trading",
         "publisher": "MT Newswires",
         "url": "https://finance.yahoo.com/markets/world-indices/articles/asian-equities-traded-us-american-154246654.html",
@@ -121,12 +127,6 @@
         "publisher": "MT Newswires",
         "url": "https://finance.yahoo.com/markets/world-indices/articles/asian-equities-traded-us-american-154744930.html",
         "published": "2026-12-04T15:47:44Z"
-      },
-      {
-        "title": "3 Indian Bank Stocks Facing The Real Test Of Higher For Longer Rates",
-        "publisher": "Simply Wall St.",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/3-indian-bank-stocks-facing-111417182.html",
-        "published": "2026-12-04T11:14:17Z"
       }
     ],
     "SBIN.NS": [
@@ -272,14 +272,14 @@
       },
       {
         "title": "India regulator accuses Nestl\u00e9, Unilever of misleading health claims",
-        "publisher": "Just Drinks",
-        "url": "https://finance.yahoo.com/healthcare/articles/india-regulator-accuses-nestl-unilever-132828149.html",
+        "publisher": "Just Food",
+        "url": "https://finance.yahoo.com/news/india-regulator-accuses-nestl-unilever-132828960.html",
         "published": "2026-10-19T13:28:28Z"
       },
       {
         "title": "India regulator accuses Nestl\u00e9, Unilever of misleading health claims",
-        "publisher": "Just Food",
-        "url": "https://finance.yahoo.com/news/india-regulator-accuses-nestl-unilever-132828960.html",
+        "publisher": "Just Drinks",
+        "url": "https://finance.yahoo.com/healthcare/articles/india-regulator-accuses-nestl-unilever-132828149.html",
         "published": "2026-10-19T13:28:28Z"
       },
       {
@@ -290,6 +290,12 @@
       }
     ],
     "INFY.NS": [
+      {
+        "title": "Asian Equities Traded in the US as American Depositary Receipts Edge Higher in Wednesday Trading",
+        "publisher": "MT Newswires",
+        "url": "https://finance.yahoo.com/markets/world-indices/articles/asian-equities-traded-us-american-153840509.html",
+        "published": "2026-12-09T15:38:40Z"
+      },
       {
         "title": "Asian Equities Traded in the US as American Depositary Receipts Edge Lower in Tuesday Trading",
         "publisher": "MT Newswires",
@@ -313,12 +319,6 @@
         "publisher": "Insider Monkey",
         "url": "https://finance.yahoo.com/markets/stocks/articles/infosys-limited-infy-sold-portfolio-151815734.html",
         "published": "2026-12-07T15:18:15Z"
-      },
-      {
-        "title": "Amdocs (DOX) Up 1.3% Since Last Earnings Report: Can It Continue?",
-        "publisher": "Zacks",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/amdocs-dox-1-3-since-153011932.html",
-        "published": "2026-12-03T15:30:11Z"
       }
     ],
     "SUNPHARMA.NS": [
