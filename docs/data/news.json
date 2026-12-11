@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-10T00:46:47+00:00",
+  "updated": "2026-12-11T03:15:39+00:00",
   "news": {
     "RELIANCE.NS": [
       {
@@ -67,6 +67,12 @@
     ],
     "HDFCBANK.NS": [
       {
+        "title": "HDFC Bank (HDB) Just Flashed Golden Cross Signal: Do You Buy?",
+        "publisher": "Zacks",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/hdfc-bank-hdb-just-flashed-135501958.html",
+        "published": "2026-12-10T13:55:01Z"
+      },
+      {
         "title": "HDFC Bank Limited (HDB) Faces Margin and Leadership Challenges: Can India\u2019s Banking Giant Regain Investor Confidence?",
         "publisher": "Insider Monkey",
         "url": "https://finance.yahoo.com/markets/stocks/articles/hdfc-bank-limited-hdb-faces-151756723.html",
@@ -89,12 +95,6 @@
         "publisher": "Reuters",
         "url": "https://finance.yahoo.com/economy/policy/articles/india-raises-policy-rate-surprise-044638277.html",
         "published": "2026-12-04T05:41:38Z"
-      },
-      {
-        "title": "The Indian Stock Market Is Suddenly Hot Again. Money Could Keep Pouring In.",
-        "publisher": "Barrons.com",
-        "url": "https://www.barrons.com/articles/india-stock-market-hot-again-f117a53a?siteid=yhoof2&yptr=yahoo",
-        "published": "2026-12-03T16:15:00Z"
       }
     ],
     "ICICIBANK.NS": [
@@ -272,14 +272,14 @@
       },
       {
         "title": "India regulator accuses Nestl\u00e9, Unilever of misleading health claims",
-        "publisher": "Just Food",
-        "url": "https://finance.yahoo.com/news/india-regulator-accuses-nestl-unilever-132828960.html",
+        "publisher": "Just Drinks",
+        "url": "https://finance.yahoo.com/healthcare/articles/india-regulator-accuses-nestl-unilever-132828149.html",
         "published": "2026-10-19T13:28:28Z"
       },
       {
         "title": "India regulator accuses Nestl\u00e9, Unilever of misleading health claims",
-        "publisher": "Just Drinks",
-        "url": "https://finance.yahoo.com/healthcare/articles/india-regulator-accuses-nestl-unilever-132828149.html",
+        "publisher": "Just Food",
+        "url": "https://finance.yahoo.com/news/india-regulator-accuses-nestl-unilever-132828960.html",
         "published": "2026-10-19T13:28:28Z"
       },
       {
@@ -413,6 +413,12 @@
     ],
     "M&M.NS": [
       {
+        "title": "Mars, Danone partner on regenerative dairy for ice cream and yogurt",
+        "publisher": "Food Dive",
+        "url": "https://finance.yahoo.com/energy/articles/mars-danone-partner-regenerative-dairy-150700006.html",
+        "published": "2026-12-10T15:07:00Z"
+      },
+      {
         "title": "Mars Finds Surprising Value in Personalized M&M\u2019s",
         "publisher": "WSJ",
         "url": "https://finance.yahoo.com/video/mars-finds-surprising-value-personalized-165600289.html",
@@ -435,15 +441,21 @@
         "publisher": "GuruFocus.com",
         "url": "https://finance.yahoo.com/markets/stocks/articles/mahindra-mahindra-ltd-mahmf-q2-032028656.html",
         "published": "2026-11-07T03:20:28Z"
-      },
-      {
-        "title": "Mahindra posts 25% rise in Q2 consolidated profit after tax",
-        "publisher": "Just Auto",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/mahindra-posts-25-rise-q2-122951970.html",
-        "published": "2026-11-06T12:29:51Z"
       }
     ],
     "ADANIENT.NS": [
+      {
+        "title": "Should AI Venture In India Require Action From Jabil (JBL) Investors?",
+        "publisher": "Simply Wall St.",
+        "url": "https://finance.yahoo.com/technology/ai/articles/ai-venture-india-require-action-101300944.html",
+        "published": "2026-12-10T10:13:00Z"
+      },
+      {
+        "title": "Why Jabil (JBL) Is Getting Fresh Attention Today",
+        "publisher": "Simply Wall St.",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/why-jabil-jbl-getting-fresh-091039143.html",
+        "published": "2026-12-10T09:10:39Z"
+      },
       {
         "title": "Dear Jabil Stock Fans, Mark Your Calendars for December 16",
         "publisher": "Barchart",
@@ -461,18 +473,6 @@
         "publisher": "Simply Wall St.",
         "url": "https://finance.yahoo.com/markets/stocks/articles/jabil-jbl-signs-india-ai-151308919.html",
         "published": "2026-11-25T15:13:08Z"
-      },
-      {
-        "title": "Reliance plans $4.6bn investment in Andhra Pradesh coal-to-gas project",
-        "publisher": "Offshore Technology",
-        "url": "https://finance.yahoo.com/news/reliance-plans-4-6bn-investment-105018840.html",
-        "published": "2026-11-13T10:50:18Z"
-      },
-      {
-        "title": "Can Jabil (JBL) Still Be A Bargain After Its AI Venture?",
-        "publisher": "Simply Wall St.",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/jabil-jbl-still-bargain-ai-100709175.html",
-        "published": "2026-10-25T10:07:09Z"
       }
     ],
     "KOTAKBANK.NS": [
