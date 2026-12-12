@@ -1,7 +1,19 @@
 {
-  "updated": "2026-12-11T03:15:39+00:00",
+  "updated": "2026-12-12T03:12:46+00:00",
   "news": {
     "RELIANCE.NS": [
+      {
+        "title": "Reliance settles KG-D6 gas migration dispute for $1.8bn",
+        "publisher": "Offshore Technology",
+        "url": "https://finance.yahoo.com/news/reliance-settles-kg-d6-gas-133223124.html",
+        "published": "2026-12-11T13:32:23Z"
+      },
+      {
+        "title": "Reliance to Pay $1.8 Billion to End Decade-Long Indian Gas Dispute",
+        "publisher": "Oilprice.com",
+        "url": "https://finance.yahoo.com/energy/articles/reliance-pay-1-8-billion-113000499.html",
+        "published": "2026-12-11T11:30:00Z"
+      },
       {
         "title": "Accenture and India\u2019s Jio to set up $480m enterprise autonomy venture",
         "publisher": "Investment Monitor",
@@ -19,18 +31,6 @@
         "publisher": "Simply Wall St.",
         "url": "https://finance.yahoo.com/markets/stocks/articles/reliance-industries-nsei-reliance-stock-011426476.html",
         "published": "2026-11-19T01:14:26Z"
-      },
-      {
-        "title": "Reliance seeks manufacturing partners for its 1,600-satellite network - Bloomberg",
-        "publisher": "Investing.com",
-        "url": "https://finance.yahoo.com/technology/articles/reliance-seeks-manufacturing-partners-1-020204124.html",
-        "published": "2026-11-18T02:02:04Z"
-      },
-      {
-        "title": "Reliance Bets $1.6 Billion on India's Biogas Boom",
-        "publisher": "Oilprice.com",
-        "url": "https://finance.yahoo.com/energy/articles/reliance-bets-1-6-billion-163000116.html",
-        "published": "2026-11-17T16:30:00Z"
       }
     ],
     "BHARTIARTL.NS": [
@@ -67,6 +67,12 @@
     ],
     "HDFCBANK.NS": [
       {
+        "title": "Asian Equities Traded in the US as American Depositary Receipts Rise in Friday Trading",
+        "publisher": "MT Newswires",
+        "url": "https://finance.yahoo.com/markets/world-indices/articles/asian-equities-traded-us-american-153927373.html",
+        "published": "2026-12-11T15:39:27Z"
+      },
+      {
         "title": "HDFC Bank (HDB) Just Flashed Golden Cross Signal: Do You Buy?",
         "publisher": "Zacks",
         "url": "https://finance.yahoo.com/markets/stocks/articles/hdfc-bank-hdb-just-flashed-135501958.html",
@@ -89,12 +95,6 @@
         "publisher": "Simply Wall St.",
         "url": "https://finance.yahoo.com/markets/stocks/articles/3-indian-bank-stocks-facing-111417182.html",
         "published": "2026-12-04T11:14:17Z"
-      },
-      {
-        "title": "India raises policy rate by a surprise 50 bps as inflation risks grow",
-        "publisher": "Reuters",
-        "url": "https://finance.yahoo.com/economy/policy/articles/india-raises-policy-rate-surprise-044638277.html",
-        "published": "2026-12-04T05:41:38Z"
       }
     ],
     "ICICIBANK.NS": [
@@ -131,6 +131,12 @@
     ],
     "SBIN.NS": [
       {
+        "title": "Ripple Partner SBI Is Down $111 Million on an XRP Stock. What Went Wrong?",
+        "publisher": "24/7 Wall St.",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/ripple-partner-sbi-down-111-154702943.html",
+        "published": "2026-12-11T15:47:02Z"
+      },
+      {
         "title": "3 Indian Bank Stocks Facing The Real Test Of Higher For Longer Rates",
         "publisher": "Simply Wall St.",
         "url": "https://finance.yahoo.com/markets/stocks/articles/3-indian-bank-stocks-facing-111417182.html",
@@ -153,12 +159,6 @@
         "publisher": "IntelliNews",
         "url": "https://finance.yahoo.com/markets/stocks/articles/corpwatch-india-clears-sbi-mutual-002113948.html",
         "published": "2026-11-27T00:21:13Z"
-      },
-      {
-        "title": "Korea pulls the plug on crypto barons' grip over exchanges",
-        "publisher": "IntelliNews",
-        "url": "https://finance.yahoo.com/markets/crypto/articles/korea-pulls-plug-crypto-barons-000626595.html",
-        "published": "2026-11-27T00:06:26Z"
       }
     ],
     "TCS.NS": [
@@ -207,12 +207,6 @@
         "published": "2026-11-17T09:04:24Z"
       },
       {
-        "title": "Jefferies sees brighter India outlook as credit, capital flows ramp up; removes HDFC Bank in portfolio revamp",
-        "publisher": "Reuters",
-        "url": "https://finance.yahoo.com/news/jefferies-sees-brighter-india-outlook-065314636.html",
-        "published": "2026-08-07T06:53:14Z"
-      },
-      {
         "title": "Bajaj Finserv Ltd (BOM:532978) (Q1 2027) Earnings Call Highlights: Strong Growth Amid Insurance ...",
         "publisher": "GuruFocus.com",
         "url": "https://finance.yahoo.com/markets/stocks/articles/bajaj-finserv-ltd-bom-532978-190139205.html",
@@ -223,6 +217,12 @@
         "publisher": "Reuters",
         "url": "https://finance.yahoo.com/news/indias-bajaj-finance-record-high-043826183.html",
         "published": "2026-07-31T10:15:48Z"
+      },
+      {
+        "title": "Bajaj Finance Ltd (BOM:500034) (Q1 2027) Earnings Call Highlights: Record Customer Additions ...",
+        "publisher": "GuruFocus.com",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/bajaj-finance-ltd-bom-500034-210105931.html",
+        "published": "2026-07-30T21:01:05Z"
       }
     ],
     "LT.NS": [
@@ -272,14 +272,14 @@
       },
       {
         "title": "India regulator accuses Nestl\u00e9, Unilever of misleading health claims",
-        "publisher": "Just Drinks",
-        "url": "https://finance.yahoo.com/healthcare/articles/india-regulator-accuses-nestl-unilever-132828149.html",
+        "publisher": "Just Food",
+        "url": "https://finance.yahoo.com/news/india-regulator-accuses-nestl-unilever-132828960.html",
         "published": "2026-10-19T13:28:28Z"
       },
       {
         "title": "India regulator accuses Nestl\u00e9, Unilever of misleading health claims",
-        "publisher": "Just Food",
-        "url": "https://finance.yahoo.com/news/india-regulator-accuses-nestl-unilever-132828960.html",
+        "publisher": "Just Drinks",
+        "url": "https://finance.yahoo.com/healthcare/articles/india-regulator-accuses-nestl-unilever-132828149.html",
         "published": "2026-10-19T13:28:28Z"
       },
       {
@@ -379,10 +379,10 @@
         "published": "2026-08-15T01:04:55Z"
       },
       {
-        "title": "Maruti Suzuki eyes 6.3 million-unit India car market by FY31",
-        "publisher": "Just Auto",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/maruti-suzuki-eyes-6-3-160907516.html",
-        "published": "2026-08-10T16:09:07Z"
+        "title": "Exclusive-Emails reveal Indian carmakers' fuel contamination worries before public retreat",
+        "publisher": "Reuters",
+        "url": "https://finance.yahoo.com/news/exclusive-emails-reveal-indian-carmakers-060120603.html",
+        "published": "2026-08-13T06:01:20Z"
       }
     ],
     "TITAN.NS": [
