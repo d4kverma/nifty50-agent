@@ -1,7 +1,19 @@
 {
-  "updated": "2026-12-12T03:12:46+00:00",
+  "updated": "2026-12-15T07:32:00+00:00",
   "news": {
     "RELIANCE.NS": [
+      {
+        "title": "Reliance Industries Stock And 2 Oil Producers Facing China Demand Peak",
+        "publisher": "Simply Wall St.",
+        "url": "https://finance.yahoo.com/energy/articles/reliance-industries-stock-2-oil-051140255.html",
+        "published": "2026-12-15T05:11:40Z"
+      },
+      {
+        "title": "Reliance to pay India $1.8bn in KG-D6 gas dispute",
+        "publisher": "IntelliNews",
+        "url": "https://finance.yahoo.com/energy/articles/reliance-pay-india-1-8bn-015114666.html",
+        "published": "2026-12-14T01:51:14Z"
+      },
       {
         "title": "Reliance settles KG-D6 gas migration dispute for $1.8bn",
         "publisher": "Offshore Technology",
@@ -19,18 +31,6 @@
         "publisher": "Investment Monitor",
         "url": "https://finance.yahoo.com/technology/articles/accenture-india-jio-set-480m-121643314.html",
         "published": "2026-12-04T12:16:43Z"
-      },
-      {
-        "title": "Ambani\u2019s Jio takes aim at the US enterprise AI market in $480M venture with Accenture",
-        "publisher": "TechCrunch",
-        "url": "https://finance.yahoo.com/technology/ai/articles/ambani-jio-takes-aim-u-130150383.html",
-        "published": "2026-12-02T13:01:50Z"
-      },
-      {
-        "title": "Reliance Industries (NSEI:RELIANCE) Stock Sees Modest Fair Value Cut As Growth Assumptions Ease",
-        "publisher": "Simply Wall St.",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/reliance-industries-nsei-reliance-stock-011426476.html",
-        "published": "2026-11-19T01:14:26Z"
       }
     ],
     "BHARTIARTL.NS": [
@@ -131,6 +131,18 @@
     ],
     "SBIN.NS": [
       {
+        "title": "South Korea\u2019s K Bank Taps Japan\u2019s SBI for Yen Stablecoin Transfer Tests",
+        "publisher": "Unchained",
+        "url": "https://finance.yahoo.com/markets/crypto/articles/south-korea-k-bank-taps-113000407.html",
+        "published": "2026-12-14T11:30:00Z"
+      },
+      {
+        "title": "What SBI Card Holders Got Wrong Before The Slide",
+        "publisher": "Simply Wall St.",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/sbi-card-holders-got-wrong-070908260.html",
+        "published": "2026-12-12T07:09:08Z"
+      },
+      {
         "title": "Ripple Partner SBI Is Down $111 Million on an XRP Stock. What Went Wrong?",
         "publisher": "24/7 Wall St.",
         "url": "https://finance.yahoo.com/markets/stocks/articles/ripple-partner-sbi-down-111-154702943.html",
@@ -147,21 +159,15 @@
         "publisher": "Oilprice.com",
         "url": "https://finance.yahoo.com/energy/articles/india-central-bank-rolls-back-111500270.html",
         "published": "2026-12-01T11:15:00Z"
-      },
-      {
-        "title": "European Stock Indexes Rise as Tech Rally Extends",
-        "publisher": "The Wall Street Journal",
-        "url": "https://www.wsj.com/finance/stocks/nikkei-rises-0-4-led-by-banks-trading-houses-7e23720e?siteid=yhoof2&yptr=yahoo",
-        "published": "2026-11-27T08:32:00Z"
-      },
-      {
-        "title": "CORPWATCH: India clears SBI Mutual Fund for near-10% South Indian Bank stake",
-        "publisher": "IntelliNews",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/corpwatch-india-clears-sbi-mutual-002113948.html",
-        "published": "2026-11-27T00:21:13Z"
       }
     ],
     "TCS.NS": [
+      {
+        "title": "Indian IT Stocks Gaining Attention as AI Trade Crowding Starts to Crack",
+        "publisher": "Simply Wall St.",
+        "url": "https://finance.yahoo.com/technology/ai/articles/indian-stocks-gaining-attention-ai-020656534.html",
+        "published": "2026-12-14T02:06:56Z"
+      },
       {
         "title": "Can Best Buy (BBY) Stay Reasonable On Future Cash Flow?",
         "publisher": "Simply Wall St.",
@@ -185,12 +191,6 @@
         "publisher": "Fortune",
         "url": "https://finance.yahoo.com/technology/articles/satya-nadella-went-h-1b-193752422.html",
         "published": "2026-10-12T19:37:52Z"
-      },
-      {
-        "title": "Why Infosys Can Shrug Off the US Green-Card Suspension, For Now",
-        "publisher": "TIKR",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/why-infosys-shrug-off-us-065617881.html",
-        "published": "2026-10-11T06:56:17Z"
       }
     ],
     "BAJFINANCE.NS": [
@@ -207,6 +207,12 @@
         "published": "2026-11-17T09:04:24Z"
       },
       {
+        "title": "Jefferies sees brighter India outlook as credit, capital flows ramp up; removes HDFC Bank in portfolio revamp",
+        "publisher": "Reuters",
+        "url": "https://finance.yahoo.com/news/jefferies-sees-brighter-india-outlook-065314636.html",
+        "published": "2026-08-07T06:53:14Z"
+      },
+      {
         "title": "Bajaj Finserv Ltd (BOM:532978) (Q1 2027) Earnings Call Highlights: Strong Growth Amid Insurance ...",
         "publisher": "GuruFocus.com",
         "url": "https://finance.yahoo.com/markets/stocks/articles/bajaj-finserv-ltd-bom-532978-190139205.html",
@@ -217,12 +223,6 @@
         "publisher": "Reuters",
         "url": "https://finance.yahoo.com/news/indias-bajaj-finance-record-high-043826183.html",
         "published": "2026-07-31T10:15:48Z"
-      },
-      {
-        "title": "Bajaj Finance Ltd (BOM:500034) (Q1 2027) Earnings Call Highlights: Record Customer Additions ...",
-        "publisher": "GuruFocus.com",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/bajaj-finance-ltd-bom-500034-210105931.html",
-        "published": "2026-07-30T21:01:05Z"
       }
     ],
     "LT.NS": [
@@ -259,6 +259,12 @@
     ],
     "HINDUNILVR.NS": [
       {
+        "title": "Tata Consumer Products Stock And The Canada India Tariff Shift",
+        "publisher": "Simply Wall St.",
+        "url": "https://finance.yahoo.com/economy/policy/articles/tata-consumer-products-stock-canada-090855088.html",
+        "published": "2026-12-13T09:08:55Z"
+      },
+      {
         "title": "3 Indian Consumer Staples Stocks With Pricing Power When Inflation Stays High",
         "publisher": "Simply Wall St.",
         "url": "https://finance.yahoo.com/markets/stocks/articles/3-indian-consumer-staples-stocks-151232798.html",
@@ -272,24 +278,24 @@
       },
       {
         "title": "India regulator accuses Nestl\u00e9, Unilever of misleading health claims",
-        "publisher": "Just Food",
-        "url": "https://finance.yahoo.com/news/india-regulator-accuses-nestl-unilever-132828960.html",
-        "published": "2026-10-19T13:28:28Z"
-      },
-      {
-        "title": "India regulator accuses Nestl\u00e9, Unilever of misleading health claims",
         "publisher": "Just Drinks",
         "url": "https://finance.yahoo.com/healthcare/articles/india-regulator-accuses-nestl-unilever-132828149.html",
         "published": "2026-10-19T13:28:28Z"
       },
       {
-        "title": "Nestle, Unilever face regulatory action in India over misleading health claims",
-        "publisher": "Investing.com",
-        "url": "https://finance.yahoo.com/healthcare/articles/nestle-unilever-face-regulatory-action-081053727.html",
-        "published": "2026-10-18T08:10:53Z"
+        "title": "India regulator accuses Nestl\u00e9, Unilever of misleading health claims",
+        "publisher": "Just Food",
+        "url": "https://finance.yahoo.com/news/india-regulator-accuses-nestl-unilever-132828960.html",
+        "published": "2026-10-19T13:28:28Z"
       }
     ],
     "INFY.NS": [
+      {
+        "title": "Indian IT Stocks Gaining Attention as AI Trade Crowding Starts to Crack",
+        "publisher": "Simply Wall St.",
+        "url": "https://finance.yahoo.com/technology/ai/articles/indian-stocks-gaining-attention-ai-020656534.html",
+        "published": "2026-12-14T02:06:56Z"
+      },
       {
         "title": "Asian Equities Traded in the US as American Depositary Receipts Edge Higher in Wednesday Trading",
         "publisher": "MT Newswires",
@@ -313,15 +319,15 @@
         "publisher": "MT Newswires",
         "url": "https://finance.yahoo.com/markets/world-indices/articles/asian-equities-traded-us-american-154038395.html",
         "published": "2026-12-07T15:40:38Z"
-      },
-      {
-        "title": "Infosys Limited (INFY) Was Sold From the Portfolio: Why Are Growth Concerns Weighing on Its Investment Case?",
-        "publisher": "Insider Monkey",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/infosys-limited-infy-sold-portfolio-151815734.html",
-        "published": "2026-12-07T15:18:15Z"
       }
     ],
     "SUNPHARMA.NS": [
+      {
+        "title": "Perimeter Group Soars 13% on S&P SmallCap 600 Inclusion",
+        "publisher": "TIKR",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/perimeter-group-soars-13-p-150838354.html",
+        "published": "2026-12-14T15:08:38Z"
+      },
       {
         "title": "FDA Decision Watch: What Investors Need To Know About Four Upcoming Drug Rulings",
         "publisher": "Stocktwits",
@@ -345,12 +351,6 @@
         "publisher": "Pharmaceutical Technology",
         "url": "https://finance.yahoo.com/healthcare/articles/trump-lines-mfn-deals-nine-120516629.html",
         "published": "2026-09-01T12:05:16Z"
-      },
-      {
-        "title": "$19.6B Infusion In US Plants With Lower Drug Prices: White House\u2019s Deal With Mid-size Drugmakers",
-        "publisher": "Stocktwits",
-        "url": "https://finance.yahoo.com/healthcare/articles/19-6b-infusion-us-plants-224359435.html",
-        "published": "2026-08-31T22:43:59Z"
       }
     ],
     "MARUTI.NS": [
@@ -379,10 +379,10 @@
         "published": "2026-08-15T01:04:55Z"
       },
       {
-        "title": "Exclusive-Emails reveal Indian carmakers' fuel contamination worries before public retreat",
-        "publisher": "Reuters",
-        "url": "https://finance.yahoo.com/news/exclusive-emails-reveal-indian-carmakers-060120603.html",
-        "published": "2026-08-13T06:01:20Z"
+        "title": "Maruti Suzuki eyes 6.3 million-unit India car market by FY31",
+        "publisher": "Just Auto",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/maruti-suzuki-eyes-6-3-160907516.html",
+        "published": "2026-08-10T16:09:07Z"
       }
     ],
     "TITAN.NS": [
@@ -509,6 +509,12 @@
     ],
     "ADANIPORTS.NS": [
       {
+        "title": "Adani Ports Stock And 2 Trade Picks For The Canada India Shipping Shift",
+        "publisher": "Simply Wall St.",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/adani-ports-stock-2-trade-080929186.html",
+        "published": "2026-12-13T08:09:29Z"
+      },
+      {
         "title": "CORPWATCH: India\u2019s Adani Ports buys Karanja terminal near Mumbai for $74mn",
         "publisher": "IntelliNews",
         "url": "https://finance.yahoo.com/real-estate/articles/corpwatch-india-adani-ports-buys-153620856.html",
@@ -531,12 +537,6 @@
         "publisher": "Simply Wall St.",
         "url": "https://finance.yahoo.com/markets/stocks/articles/3-india-logistics-stocks-riding-031054748.html",
         "published": "2026-10-04T03:10:54Z"
-      },
-      {
-        "title": "Adani Ports Stock And Gulf Port Shares In Focus As Cargo Routes Shift",
-        "publisher": "Simply Wall St.",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/adani-ports-stock-gulf-port-051515502.html",
-        "published": "2026-09-20T05:15:15Z"
       }
     ],
     "AXISBANK.NS": [
@@ -573,6 +573,12 @@
     ],
     "HCLTECH.NS": [
       {
+        "title": "Indian IT Stocks Gaining Attention as AI Trade Crowding Starts to Crack",
+        "publisher": "Simply Wall St.",
+        "url": "https://finance.yahoo.com/technology/ai/articles/indian-stocks-gaining-attention-ai-020656534.html",
+        "published": "2026-12-14T02:06:56Z"
+      },
+      {
         "title": "ANT Stock Surges Over 9% To Fresh Record High, Up 47% From IPO Price",
         "publisher": "Stocktwits",
         "url": "https://finance.yahoo.com/markets/stocks/articles/ant-stock-surges-over-9-175130436.html",
@@ -595,12 +601,6 @@
         "publisher": "Forkast News",
         "url": "https://finance.yahoo.com/technology/ai/articles/hcltech-anthropic-partner-governed-agentic-102955578.html",
         "published": "2026-10-13T10:29:55Z"
-      },
-      {
-        "title": "Satya Nadella went from H-1B worker to Microsoft CEO. The Trump administration just shut that path for his employees",
-        "publisher": "Fortune",
-        "url": "https://finance.yahoo.com/technology/articles/satya-nadella-went-h-1b-193752422.html",
-        "published": "2026-10-12T19:37:52Z"
       }
     ],
     "ITC.NS": []
