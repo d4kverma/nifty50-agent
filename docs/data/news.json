@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-15T07:32:00+00:00",
+  "updated": "2026-12-16T04:43:12+00:00",
   "news": {
     "RELIANCE.NS": [
       {
@@ -67,6 +67,12 @@
     ],
     "HDFCBANK.NS": [
       {
+        "title": "Asian Equities Traded in the US as American Depositary Receipts Decline Sharply in Tuesday Trading",
+        "publisher": "MT Newswires",
+        "url": "https://finance.yahoo.com/markets/world-indices/articles/asian-equities-traded-us-american-154839650.html",
+        "published": "2026-12-15T15:48:39Z"
+      },
+      {
         "title": "Asian Equities Traded in the US as American Depositary Receipts Rise in Friday Trading",
         "publisher": "MT Newswires",
         "url": "https://finance.yahoo.com/markets/world-indices/articles/asian-equities-traded-us-american-153927373.html",
@@ -89,15 +95,15 @@
         "publisher": "TIKR",
         "url": "https://finance.yahoo.com/markets/stocks/articles/9-big-funds-bought-hdfc-133550205.html",
         "published": "2026-12-06T13:35:50Z"
-      },
-      {
-        "title": "3 Indian Bank Stocks Facing The Real Test Of Higher For Longer Rates",
-        "publisher": "Simply Wall St.",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/3-indian-bank-stocks-facing-111417182.html",
-        "published": "2026-12-04T11:14:17Z"
       }
     ],
     "ICICIBANK.NS": [
+      {
+        "title": "Top Research Reports for Amazon, Morgan Stanley & Applied Materials",
+        "publisher": "Zacks",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/top-research-reports-amazon-morgan-214000257.html",
+        "published": "2026-12-15T21:40:00Z"
+      },
       {
         "title": "Asian Equities Traded in the US as American Depositary Receipts Edge Higher in Wednesday Trading",
         "publisher": "MT Newswires",
@@ -121,12 +127,6 @@
         "publisher": "TIKR",
         "url": "https://finance.yahoo.com/markets/stocks/articles/9-big-funds-bought-hdfc-133550205.html",
         "published": "2026-12-06T13:35:50Z"
-      },
-      {
-        "title": "Asian Equities Traded in the US as American Depositary Receipts Fall in Friday Trading",
-        "publisher": "MT Newswires",
-        "url": "https://finance.yahoo.com/markets/world-indices/articles/asian-equities-traded-us-american-154744930.html",
-        "published": "2026-12-04T15:47:44Z"
       }
     ],
     "SBIN.NS": [
@@ -323,6 +323,12 @@
     ],
     "SUNPHARMA.NS": [
       {
+        "title": "3 Indian Pharma Stocks Investors Are Watching After The India US Trade Deal",
+        "publisher": "Simply Wall St.",
+        "url": "https://finance.yahoo.com/healthcare/articles/3-indian-pharma-stocks-investors-031443052.html",
+        "published": "2026-12-16T03:14:43Z"
+      },
+      {
         "title": "Perimeter Group Soars 13% on S&P SmallCap 600 Inclusion",
         "publisher": "TIKR",
         "url": "https://finance.yahoo.com/markets/stocks/articles/perimeter-group-soars-13-p-150838354.html",
@@ -345,12 +351,6 @@
         "publisher": "BioPharma Dive",
         "url": "https://finance.yahoo.com/healthcare/articles/mid-cap-biotechs-join-trump-121400658.html",
         "published": "2026-09-01T12:14:00Z"
-      },
-      {
-        "title": "Trump lines up MFN deals with nine mid-size pharmas on drug pricing push",
-        "publisher": "Pharmaceutical Technology",
-        "url": "https://finance.yahoo.com/healthcare/articles/trump-lines-mfn-deals-nine-120516629.html",
-        "published": "2026-09-01T12:05:16Z"
       }
     ],
     "MARUTI.NS": [
@@ -477,6 +477,12 @@
     ],
     "KOTAKBANK.NS": [
       {
+        "title": "Kotak Mahindra Bank restores digital services after cloud security alert",
+        "publisher": "Retail Banker International",
+        "url": "https://finance.yahoo.com/news/kotak-mahindra-bank-restores-digital-110052775.html",
+        "published": "2026-12-15T11:00:52Z"
+      },
+      {
         "title": "European Stock Indexes Rise as Tech Rally Extends",
         "publisher": "The Wall Street Journal",
         "url": "https://www.wsj.com/finance/stocks/nikkei-rises-0-4-led-by-banks-trading-houses-7e23720e?siteid=yhoof2&yptr=yahoo",
@@ -499,12 +505,6 @@
         "publisher": "Retail Banker International",
         "url": "https://finance.yahoo.com/news/cci-approves-kotak-purchase-deutsche-114639423.html",
         "published": "2026-11-04T11:46:39Z"
-      },
-      {
-        "title": "Indian bank stocks rise as RBI rate-hike bets build, Nifty Private Bank up 1%",
-        "publisher": "Investing.com",
-        "url": "https://finance.yahoo.com/economy/policy/articles/indian-bank-stocks-rise-rbi-062355615.html",
-        "published": "2026-10-06T06:23:55Z"
       }
     ],
     "ADANIPORTS.NS": [
