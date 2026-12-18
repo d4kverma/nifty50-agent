@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17T16:26:55+00:00",
+  "updated": "2026-12-18T16:09:53+00:00",
   "news": {
     "RELIANCE.NS": [
       {
@@ -67,6 +67,12 @@
     ],
     "HDFCBANK.NS": [
       {
+        "title": "Asian Equities Traded in the US as American Depositary Receipts Edge Lower in Friday Trading",
+        "publisher": "MT Newswires",
+        "url": "https://finance.yahoo.com/markets/world-indices/articles/asian-equities-traded-us-american-154108043.html",
+        "published": "2026-12-18T15:41:08Z"
+      },
+      {
         "title": "Asian Equities Traded in the US as American Depositary Receipts Decline Sharply in Tuesday Trading",
         "publisher": "MT Newswires",
         "url": "https://finance.yahoo.com/markets/world-indices/articles/asian-equities-traded-us-american-154839650.html",
@@ -89,15 +95,15 @@
         "publisher": "Insider Monkey",
         "url": "https://finance.yahoo.com/markets/stocks/articles/hdfc-bank-limited-hdb-faces-151756723.html",
         "published": "2026-12-07T15:17:56Z"
-      },
-      {
-        "title": "9 Big Funds Bought HDFC Bank Last Quarter, While 5 Sold. Who\u2019s Right?",
-        "publisher": "TIKR",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/9-big-funds-bought-hdfc-133550205.html",
-        "published": "2026-12-06T13:35:50Z"
       }
     ],
     "ICICIBANK.NS": [
+      {
+        "title": "Why Oil Prices Could Remain Stubbornly High in 2027",
+        "publisher": "Oilprice.com",
+        "url": "https://finance.yahoo.com/energy/articles/why-oil-prices-could-remain-073000588.html",
+        "published": "2026-12-18T07:30:00Z"
+      },
       {
         "title": "Top Research Reports for Amazon, Morgan Stanley & Applied Materials",
         "publisher": "Zacks",
@@ -121,15 +127,15 @@
         "publisher": "Zacks",
         "url": "https://finance.yahoo.com/markets/stocks/articles/zacks-analyst-blog-highlights-icici-140000928.html",
         "published": "2026-12-08T14:00:00Z"
-      },
-      {
-        "title": "9 Big Funds Bought HDFC Bank Last Quarter, While 5 Sold. Who\u2019s Right?",
-        "publisher": "TIKR",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/9-big-funds-bought-hdfc-133550205.html",
-        "published": "2026-12-06T13:35:50Z"
       }
     ],
     "SBIN.NS": [
+      {
+        "title": "India plans to widen foreign investment access to public sector banks \u2013 report",
+        "publisher": "Investment Monitor",
+        "url": "https://finance.yahoo.com/economy/policy/articles/india-plans-widen-foreign-investment-125907355.html",
+        "published": "2026-12-18T12:59:07Z"
+      },
       {
         "title": "South Korea\u2019s K Bank Taps Japan\u2019s SBI for Yen Stablecoin Transfer Tests",
         "publisher": "Unchained",
@@ -153,12 +159,6 @@
         "publisher": "Simply Wall St.",
         "url": "https://finance.yahoo.com/markets/stocks/articles/3-indian-bank-stocks-facing-111417182.html",
         "published": "2026-12-04T11:14:17Z"
-      },
-      {
-        "title": "India\u2019s Central Bank Rolls Back Special Dollar Support for Oil Refiners",
-        "publisher": "Oilprice.com",
-        "url": "https://finance.yahoo.com/energy/articles/india-central-bank-rolls-back-111500270.html",
-        "published": "2026-12-01T11:15:00Z"
       }
     ],
     "TCS.NS": [
@@ -207,6 +207,12 @@
         "published": "2026-11-17T09:04:24Z"
       },
       {
+        "title": "Jefferies sees brighter India outlook as credit, capital flows ramp up; removes HDFC Bank in portfolio revamp",
+        "publisher": "Reuters",
+        "url": "https://finance.yahoo.com/news/jefferies-sees-brighter-india-outlook-065314636.html",
+        "published": "2026-08-07T06:53:14Z"
+      },
+      {
         "title": "Bajaj Finserv Ltd (BOM:532978) (Q1 2027) Earnings Call Highlights: Strong Growth Amid Insurance ...",
         "publisher": "GuruFocus.com",
         "url": "https://finance.yahoo.com/markets/stocks/articles/bajaj-finserv-ltd-bom-532978-190139205.html",
@@ -217,12 +223,6 @@
         "publisher": "Reuters",
         "url": "https://finance.yahoo.com/news/indias-bajaj-finance-record-high-043826183.html",
         "published": "2026-07-31T10:15:48Z"
-      },
-      {
-        "title": "Bajaj Finance Ltd (BOM:500034) (Q1 2027) Earnings Call Highlights: Record Customer Additions ...",
-        "publisher": "GuruFocus.com",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/bajaj-finance-ltd-bom-500034-210105931.html",
-        "published": "2026-07-30T21:01:05Z"
       }
     ],
     "LT.NS": [
@@ -379,10 +379,10 @@
         "published": "2026-08-15T01:04:55Z"
       },
       {
-        "title": "Exclusive-Emails reveal Indian carmakers' fuel contamination worries before public retreat",
-        "publisher": "Reuters",
-        "url": "https://finance.yahoo.com/news/exclusive-emails-reveal-indian-carmakers-060120603.html",
-        "published": "2026-08-13T06:01:20Z"
+        "title": "Maruti Suzuki eyes 6.3 million-unit India car market by FY31",
+        "publisher": "Just Auto",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/maruti-suzuki-eyes-6-3-160907516.html",
+        "published": "2026-08-10T16:09:07Z"
       }
     ],
     "TITAN.NS": [
