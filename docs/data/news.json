@@ -1,7 +1,13 @@
 {
-  "updated": "2026-12-18T16:09:53+00:00",
+  "updated": "2026-12-21T19:46:17+00:00",
   "news": {
     "RELIANCE.NS": [
+      {
+        "title": "Repsol, Reliance, ONGC Target 210,000 Bpd at Venezuela's Carabobo",
+        "publisher": "Rigzone.com",
+        "url": "https://finance.yahoo.com/energy/articles/repsol-reliance-ongc-target-210-171130146.html",
+        "published": "2026-12-18T17:11:30Z"
+      },
       {
         "title": "Reliance joins ONGC and Repsol in deal to boost Venezuelan oil output",
         "publisher": "Offshore Technology",
@@ -25,12 +31,6 @@
         "publisher": "IntelliNews",
         "url": "https://finance.yahoo.com/energy/articles/reliance-pay-india-1-8bn-015114666.html",
         "published": "2026-12-14T01:51:14Z"
-      },
-      {
-        "title": "Reliance settles KG-D6 gas migration dispute for $1.8bn",
-        "publisher": "Offshore Technology",
-        "url": "https://finance.yahoo.com/news/reliance-settles-kg-d6-gas-133223124.html",
-        "published": "2026-12-11T13:32:23Z"
       }
     ],
     "BHARTIARTL.NS": [
@@ -131,6 +131,12 @@
     ],
     "SBIN.NS": [
       {
+        "title": "Indian government to table bank governance reforms",
+        "publisher": "Retail Banker International",
+        "url": "https://finance.yahoo.com/news/indian-government-table-bank-governance-122819409.html",
+        "published": "2026-12-21T12:28:19Z"
+      },
+      {
         "title": "India plans to widen foreign investment access to public sector banks \u2013 report",
         "publisher": "Investment Monitor",
         "url": "https://finance.yahoo.com/economy/policy/articles/india-plans-widen-foreign-investment-125907355.html",
@@ -153,12 +159,6 @@
         "publisher": "24/7 Wall St.",
         "url": "https://finance.yahoo.com/markets/stocks/articles/ripple-partner-sbi-down-111-154702943.html",
         "published": "2026-12-11T15:47:02Z"
-      },
-      {
-        "title": "3 Indian Bank Stocks Facing The Real Test Of Higher For Longer Rates",
-        "publisher": "Simply Wall St.",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/3-indian-bank-stocks-facing-111417182.html",
-        "published": "2026-12-04T11:14:17Z"
       }
     ],
     "TCS.NS": [
@@ -355,6 +355,12 @@
     ],
     "MARUTI.NS": [
       {
+        "title": "Electric Vehicles Update - Australia's Charging Infrastructure Poised for Major Expansion",
+        "publisher": "Simply Wall St.",
+        "url": "https://finance.yahoo.com/energy/articles/electric-vehicles-australias-charging-infrastructure-103930893.html",
+        "published": "2026-12-21T10:39:30Z"
+      },
+      {
         "title": "Subros Ltd (BOM:517168) (Q2 2027) Earnings Call Highlights: Strong 36% Revenue Growth Offset by ...",
         "publisher": "GuruFocus.com",
         "url": "https://finance.yahoo.com/markets/stocks/articles/subros-ltd-bom-517168-q2-190548111.html",
@@ -377,12 +383,6 @@
         "publisher": "GuruFocus.com",
         "url": "https://finance.yahoo.com/markets/stocks/articles/lumax-industries-ltd-bom-517206-010455714.html",
         "published": "2026-08-15T01:04:55Z"
-      },
-      {
-        "title": "Maruti Suzuki eyes 6.3 million-unit India car market by FY31",
-        "publisher": "Just Auto",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/maruti-suzuki-eyes-6-3-160907516.html",
-        "published": "2026-08-10T16:09:07Z"
       }
     ],
     "TITAN.NS": [
