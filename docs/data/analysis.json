@@ -1,23 +1,17 @@
 {
-  "updated": "2026-12-22T17:29:28+00:00",
+  "updated": "2026-12-23T17:10:15+00:00",
   "analysis": {
     "RELIANCE.NS": {
-      "sma20": 1312.06,
-      "sma50": 1281.64,
-      "rsi14": 11.89,
-      "macd": -20.38,
-      "macd_signal": -7.23,
+      "sma20": 1305.12,
+      "sma50": 1282.94,
+      "rsi14": 13.06,
+      "macd": -21.75,
+      "macd_signal": -10.14,
       "signal": "Bullish",
       "action": "BUY",
-      "action_reason": "Uptrend (SMA20 1312 > SMA50 1282), RSI 12 not overbought.",
+      "action_reason": "Uptrend (SMA20 1305 > SMA50 1283), RSI 13 not overbought.",
       "exit_rule": "Exit if SMA20 crosses back below SMA50, or RSI rises above 70 (overbought \u2014 consider booking profit).",
       "history": [
-        {
-          "date": "2026-04-01",
-          "close": 1362.9,
-          "sma20": 1382.96,
-          "sma50": 1402.15
-        },
         {
           "date": "2026-04-02",
           "close": 1344.28,
@@ -1091,26 +1085,26 @@
           "close": 1235.0,
           "sma20": 1312.06,
           "sma50": 1281.64
+        },
+        {
+          "date": "2026-12-23",
+          "close": 1235.0,
+          "sma20": 1305.12,
+          "sma50": 1282.94
         }
       ]
     },
     "BHARTIARTL.NS": {
-      "sma20": 2046.69,
-      "sma50": 2014.99,
-      "rsi14": 35.07,
-      "macd": -9.9,
-      "macd_signal": -0.49,
+      "sma20": 2040.31,
+      "sma50": 2018.69,
+      "rsi14": 33.79,
+      "macd": -11.91,
+      "macd_signal": -2.78,
       "signal": "Bullish",
       "action": "BUY",
-      "action_reason": "Uptrend (SMA20 2047 > SMA50 2015), RSI 35 not overbought.",
+      "action_reason": "Uptrend (SMA20 2040 > SMA50 2019), RSI 34 not overbought.",
       "exit_rule": "Exit if SMA20 crosses back below SMA50, or RSI rises above 70 (overbought \u2014 consider booking profit).",
       "history": [
-        {
-          "date": "2026-04-01",
-          "close": 1759.75,
-          "sma20": 1810.77,
-          "sma50": 1902.9
-        },
         {
           "date": "2026-04-02",
           "close": 1767.46,
@@ -2184,26 +2178,26 @@
           "close": 1990.0,
           "sma20": 2046.69,
           "sma50": 2014.99
+        },
+        {
+          "date": "2026-12-23",
+          "close": 1990.0,
+          "sma20": 2040.31,
+          "sma50": 2018.69
         }
       ]
     },
     "HDFCBANK.NS": {
-      "sma20": 866.67,
-      "sma50": 794.36,
-      "rsi14": 54.64,
-      "macd": 19.99,
-      "macd_signal": 24.71,
+      "sma20": 867.61,
+      "sma50": 797.52,
+      "rsi14": 52.24,
+      "macd": 18.3,
+      "macd_signal": 23.43,
       "signal": "Bullish",
       "action": "BUY",
-      "action_reason": "Uptrend (SMA20 867 > SMA50 794), RSI 55 not overbought.",
+      "action_reason": "Uptrend (SMA20 868 > SMA50 798), RSI 52 not overbought.",
       "exit_rule": "Exit if SMA20 crosses back below SMA50, or RSI rises above 70 (overbought \u2014 consider booking profit).",
       "history": [
-        {
-          "date": "2026-04-01",
-          "close": 730.17,
-          "sma20": 801.04,
-          "sma50": 866.24
-        },
         {
           "date": "2026-04-02",
           "close": 738.68,
@@ -3277,26 +3271,26 @@
           "close": 864.7,
           "sma20": 866.67,
           "sma50": 794.36
+        },
+        {
+          "date": "2026-12-23",
+          "close": 865.0,
+          "sma20": 867.61,
+          "sma50": 797.52
         }
       ]
     },
     "ICICIBANK.NS": {
-      "sma20": 1648.45,
-      "sma50": 1538.41,
-      "rsi14": 42.01,
-      "macd": 24.16,
-      "macd_signal": 36.83,
+      "sma20": 1648.05,
+      "sma50": 1543.96,
+      "rsi14": 47.17,
+      "macd": 21.56,
+      "macd_signal": 33.78,
       "signal": "Bullish",
       "action": "BUY",
-      "action_reason": "Uptrend (SMA20 1648 > SMA50 1538), RSI 42 not overbought.",
+      "action_reason": "Uptrend (SMA20 1648 > SMA50 1544), RSI 47 not overbought.",
       "exit_rule": "Exit if SMA20 crosses back below SMA50, or RSI rises above 70 (overbought \u2014 consider booking profit).",
       "history": [
-        {
-          "date": "2026-04-01",
-          "close": 1202.56,
-          "sma20": 1266.77,
-          "sma50": 1332.92
-        },
         {
           "date": "2026-04-02",
           "close": 1205.64,
@@ -4370,26 +4364,26 @@
           "close": 1620.0,
           "sma20": 1648.45,
           "sma50": 1538.41
+        },
+        {
+          "date": "2026-12-23",
+          "close": 1632.1,
+          "sma20": 1648.05,
+          "sma50": 1543.96
         }
       ]
     },
     "SBIN.NS": {
-      "sma20": 1120.83,
-      "sma50": 1056.63,
-      "rsi14": 38.01,
-      "macd": 5.2,
-      "macd_signal": 15.31,
+      "sma20": 1118.51,
+      "sma50": 1059.29,
+      "rsi14": 43.47,
+      "macd": 3.77,
+      "macd_signal": 13.0,
       "signal": "Bullish",
       "action": "BUY",
-      "action_reason": "Uptrend (SMA20 1121 > SMA50 1057), RSI 38 not overbought.",
+      "action_reason": "Uptrend (SMA20 1119 > SMA50 1059), RSI 43 not overbought.",
       "exit_rule": "Exit if SMA20 crosses back below SMA50, or RSI rises above 70 (overbought \u2014 consider booking profit).",
       "history": [
-        {
-          "date": "2026-04-01",
-          "close": 999.78,
-          "sma20": 1058.86,
-          "sma50": 1087.05
-        },
         {
           "date": "2026-04-02",
           "close": 1000.37,
@@ -5463,26 +5457,26 @@
           "close": 1086.2,
           "sma20": 1120.83,
           "sma50": 1056.63
+        },
+        {
+          "date": "2026-12-23",
+          "close": 1091.8,
+          "sma20": 1118.51,
+          "sma50": 1059.29
         }
       ]
     },
     "TCS.NS": {
-      "sma20": 2587.67,
-      "sma50": 2489.73,
-      "rsi14": 51.0,
-      "macd": 20.57,
-      "macd_signal": 39.98,
+      "sma20": 2586.81,
+      "sma50": 2496.84,
+      "rsi14": 50.0,
+      "macd": 14.01,
+      "macd_signal": 34.79,
       "signal": "Bullish",
       "action": "BUY",
-      "action_reason": "Uptrend (SMA20 2588 > SMA50 2490), RSI 51 not overbought.",
+      "action_reason": "Uptrend (SMA20 2587 > SMA50 2497), RSI 50 not overbought.",
       "exit_rule": "Exit if SMA20 crosses back below SMA50, or RSI rises above 70 (overbought \u2014 consider booking profit).",
       "history": [
-        {
-          "date": "2026-04-01",
-          "close": 2350.53,
-          "sma20": 2391.39,
-          "sma50": 2670.39
-        },
         {
           "date": "2026-04-02",
           "close": 2392.01,
@@ -6556,26 +6550,26 @@
           "close": 2533.0,
           "sma20": 2587.67,
           "sma50": 2489.73
+        },
+        {
+          "date": "2026-12-23",
+          "close": 2500.0,
+          "sma20": 2586.81,
+          "sma50": 2496.84
         }
       ]
     },
     "BAJFINANCE.NS": {
-      "sma20": 1087.42,
-      "sma50": 1040.5,
-      "rsi14": 45.64,
-      "macd": 6.3,
-      "macd_signal": 11.27,
+      "sma20": 1085.2,
+      "sma50": 1043.04,
+      "rsi14": 49.02,
+      "macd": 6.15,
+      "macd_signal": 10.24,
       "signal": "Bullish",
       "action": "BUY",
-      "action_reason": "Uptrend (SMA20 1087 > SMA50 1041), RSI 46 not overbought.",
+      "action_reason": "Uptrend (SMA20 1085 > SMA50 1043), RSI 49 not overbought.",
       "exit_rule": "Exit if SMA20 crosses back below SMA50, or RSI rises above 70 (overbought \u2014 consider booking profit).",
       "history": [
-        {
-          "date": "2026-04-01",
-          "close": 812.31,
-          "sma20": 875.73,
-          "sma50": 932.24
-        },
         {
           "date": "2026-04-02",
           "close": 821.8,
@@ -7649,26 +7643,26 @@
           "close": 1067.7,
           "sma20": 1087.42,
           "sma50": 1040.5
+        },
+        {
+          "date": "2026-12-23",
+          "close": 1087.0,
+          "sma20": 1085.2,
+          "sma50": 1043.04
         }
       ]
     },
     "LT.NS": {
-      "sma20": 4184.7,
-      "sma50": 4014.28,
-      "rsi14": 68.03,
-      "macd": 65.53,
-      "macd_signal": 61.46,
+      "sma20": 4191.17,
+      "sma50": 4025.92,
+      "rsi14": 68.52,
+      "macd": 64.86,
+      "macd_signal": 62.14,
       "signal": "Bullish",
       "action": "BUY",
-      "action_reason": "Uptrend (SMA20 4185 > SMA50 4014), RSI 68 not overbought.",
+      "action_reason": "Uptrend (SMA20 4191 > SMA50 4026), RSI 69 not overbought.",
       "exit_rule": "Exit if SMA20 crosses back below SMA50, or RSI rises above 70 (overbought \u2014 consider booking profit).",
       "history": [
-        {
-          "date": "2026-04-01",
-          "close": 3572.6,
-          "sma20": 3630.88,
-          "sma50": 3874.45
-        },
         {
           "date": "2026-04-02",
           "close": 3578.15,
@@ -8742,26 +8736,26 @@
           "close": 4259.0,
           "sma20": 4184.7,
           "sma50": 4014.28
+        },
+        {
+          "date": "2026-12-23",
+          "close": 4285.4,
+          "sma20": 4191.17,
+          "sma50": 4025.92
         }
       ]
     },
     "HINDUNILVR.NS": {
-      "sma20": 2179.15,
-      "sma50": 2018.01,
-      "rsi14": 50.49,
-      "macd": 40.39,
-      "macd_signal": 54.73,
+      "sma20": 2181.51,
+      "sma50": 2025.0,
+      "rsi14": 54.42,
+      "macd": 38.67,
+      "macd_signal": 51.52,
       "signal": "Bullish",
       "action": "BUY",
-      "action_reason": "Uptrend (SMA20 2179 > SMA50 2018), RSI 50 not overbought.",
+      "action_reason": "Uptrend (SMA20 2182 > SMA50 2025), RSI 54 not overbought.",
       "exit_rule": "Exit if SMA20 crosses back below SMA50, or RSI rises above 70 (overbought \u2014 consider booking profit).",
       "history": [
-        {
-          "date": "2026-04-01",
-          "close": 2024.71,
-          "sma20": 2108.41,
-          "sma50": 2238.16
-        },
         {
           "date": "2026-04-02",
           "close": 2025.3,
@@ -9835,26 +9829,26 @@
           "close": 2152.5,
           "sma20": 2179.15,
           "sma50": 2018.01
+        },
+        {
+          "date": "2026-12-23",
+          "close": 2189.0,
+          "sma20": 2181.51,
+          "sma50": 2025.0
         }
       ]
     },
     "INFY.NS": {
-      "sma20": 1167.42,
-      "sma50": 1137.29,
-      "rsi14": 43.37,
-      "macd": -4.36,
-      "macd_signal": 8.58,
+      "sma20": 1166.22,
+      "sma50": 1139.4,
+      "rsi14": 42.2,
+      "macd": -7.14,
+      "macd_signal": 5.44,
       "signal": "Bullish",
       "action": "BUY",
-      "action_reason": "Uptrend (SMA20 1167 > SMA50 1137), RSI 43 not overbought.",
+      "action_reason": "Uptrend (SMA20 1166 > SMA50 1139), RSI 42 not overbought.",
       "exit_rule": "Exit if SMA20 crosses back below SMA50, or RSI rises above 70 (overbought \u2014 consider booking profit).",
       "history": [
-        {
-          "date": "2026-04-01",
-          "close": 1220.72,
-          "sma20": 1217.57,
-          "sma50": 1349.68
-        },
         {
           "date": "2026-04-02",
           "close": 1244.73,
@@ -10928,26 +10922,26 @@
           "close": 1118.1,
           "sma20": 1167.42,
           "sma50": 1137.29
+        },
+        {
+          "date": "2026-12-23",
+          "close": 1106.0,
+          "sma20": 1166.22,
+          "sma50": 1139.4
         }
       ]
     },
     "SUNPHARMA.NS": {
-      "sma20": 1977.96,
-      "sma50": 1874.57,
-      "rsi14": 81.1,
-      "macd": 73.08,
-      "macd_signal": 51.12,
+      "sma20": 1990.61,
+      "sma50": 1882.45,
+      "rsi14": 81.06,
+      "macd": 75.89,
+      "macd_signal": 56.07,
       "signal": "Neutral",
       "action": "HOLD",
       "action_reason": "Uptrend intact but RSI 81 is overbought \u2014 chasing here is riskier.",
       "exit_rule": "Consider booking partial profit now; full exit if SMA20 crosses below SMA50.",
       "history": [
-        {
-          "date": "2026-04-01",
-          "close": 1723.98,
-          "sma20": 1776.53,
-          "sma50": 1716.62
-        },
         {
           "date": "2026-04-02",
           "close": 1689.17,
@@ -12021,26 +12015,26 @@
           "close": 2150.0,
           "sma20": 1977.96,
           "sma50": 1874.57
+        },
+        {
+          "date": "2026-12-23",
+          "close": 2154.0,
+          "sma20": 1990.61,
+          "sma50": 1882.45
         }
       ]
     },
     "MARUTI.NS": {
-      "sma20": 13679.55,
-      "sma50": 12723.94,
-      "rsi14": 49.24,
-      "macd": 189.08,
-      "macd_signal": 256.65,
+      "sma20": 13642.05,
+      "sma50": 12764.54,
+      "rsi14": 43.71,
+      "macd": 162.97,
+      "macd_signal": 237.92,
       "signal": "Bullish",
       "action": "BUY",
-      "action_reason": "Uptrend (SMA20 13680 > SMA50 12724), RSI 49 not overbought.",
+      "action_reason": "Uptrend (SMA20 13642 > SMA50 12765), RSI 44 not overbought.",
       "exit_rule": "Exit if SMA20 crosses back below SMA50, or RSI rises above 70 (overbought \u2014 consider booking profit).",
       "history": [
-        {
-          "date": "2026-04-01",
-          "close": 12384.62,
-          "sma20": 12984.84,
-          "sma50": 14202.37
-        },
         {
           "date": "2026-04-02",
           "close": 12505.41,
@@ -13114,26 +13108,26 @@
           "close": 13625.0,
           "sma20": 13679.55,
           "sma50": 12723.94
+        },
+        {
+          "date": "2026-12-23",
+          "close": 13450.0,
+          "sma20": 13642.05,
+          "sma50": 12764.54
         }
       ]
     },
     "TITAN.NS": {
-      "sma20": 4714.07,
-      "sma50": 4642.21,
-      "rsi14": 63.6,
-      "macd": 17.4,
-      "macd_signal": 17.35,
+      "sma20": 4721.99,
+      "sma50": 4650.91,
+      "rsi14": 65.18,
+      "macd": 24.59,
+      "macd_signal": 18.8,
       "signal": "Bullish",
       "action": "BUY",
-      "action_reason": "Uptrend (SMA20 4714 > SMA50 4642), RSI 64 not overbought.",
+      "action_reason": "Uptrend (SMA20 4722 > SMA50 4651), RSI 65 not overbought.",
       "exit_rule": "Exit if SMA20 crosses back below SMA50, or RSI rises above 70 (overbought \u2014 consider booking profit).",
       "history": [
-        {
-          "date": "2026-04-01",
-          "close": 4052.2,
-          "sma20": 4085.52,
-          "sma50": 4120.53
-        },
         {
           "date": "2026-04-02",
           "close": 4083.8,
@@ -14207,26 +14201,26 @@
           "close": 4800.0,
           "sma20": 4714.07,
           "sma50": 4642.21
+        },
+        {
+          "date": "2026-12-23",
+          "close": 4845.0,
+          "sma20": 4721.99,
+          "sma50": 4650.91
         }
       ]
     },
     "M&M.NS": {
-      "sma20": 3452.65,
-      "sma50": 3224.31,
-      "rsi14": 56.48,
-      "macd": 59.25,
-      "macd_signal": 70.14,
+      "sma20": 3452.4,
+      "sma50": 3238.48,
+      "rsi14": 65.14,
+      "macd": 58.07,
+      "macd_signal": 67.73,
       "signal": "Bullish",
       "action": "BUY",
-      "action_reason": "Uptrend (SMA20 3453 > SMA50 3224), RSI 56 not overbought.",
+      "action_reason": "Uptrend (SMA20 3452 > SMA50 3238), RSI 65 not overbought.",
       "exit_rule": "Exit if SMA20 crosses back below SMA50, or RSI rises above 70 (overbought \u2014 consider booking profit).",
       "history": [
-        {
-          "date": "2026-04-01",
-          "close": 3000.0,
-          "sma20": 3093.75,
-          "sma50": 3328.18
-        },
         {
           "date": "2026-04-02",
           "close": 2980.4,
@@ -15300,26 +15294,26 @@
           "close": 3478.2,
           "sma20": 3452.65,
           "sma50": 3224.31
+        },
+        {
+          "date": "2026-12-23",
+          "close": 3504.6,
+          "sma20": 3452.4,
+          "sma50": 3238.48
         }
       ]
     },
     "ADANIENT.NS": {
-      "sma20": 2519.44,
-      "sma50": 2596.65,
-      "rsi14": 4.13,
-      "macd": -91.84,
-      "macd_signal": -65.14,
+      "sma20": 2499.02,
+      "sma50": 2589.16,
+      "rsi14": 4.14,
+      "macd": -98.13,
+      "macd_signal": -71.74,
       "signal": "Neutral",
       "action": "SELL",
-      "action_reason": "Downtrend (SMA20 2519 < SMA50 2597) , RSI oversold at 4.",
+      "action_reason": "Downtrend (SMA20 2499 < SMA50 2589) , RSI oversold at 4.",
       "exit_rule": "Re-entry candidate once SMA20 crosses back above SMA50.",
       "history": [
-        {
-          "date": "2026-04-01",
-          "close": 1841.68,
-          "sma20": 1951.63,
-          "sma50": 2064.36
-        },
         {
           "date": "2026-04-02",
           "close": 1833.38,
@@ -16393,26 +16387,26 @@
           "close": 2268.3,
           "sma20": 2519.44,
           "sma50": 2596.65
+        },
+        {
+          "date": "2026-12-23",
+          "close": 2260.0,
+          "sma20": 2499.02,
+          "sma50": 2589.16
         }
       ]
     },
     "KOTAKBANK.NS": {
-      "sma20": 516.94,
-      "sma50": 485.41,
-      "rsi14": 46.18,
-      "macd": 9.05,
-      "macd_signal": 11.65,
+      "sma20": 517.02,
+      "sma50": 486.8,
+      "rsi14": 45.06,
+      "macd": 7.84,
+      "macd_signal": 10.89,
       "signal": "Bullish",
       "action": "BUY",
-      "action_reason": "Uptrend (SMA20 517 > SMA50 485), RSI 46 not overbought.",
+      "action_reason": "Uptrend (SMA20 517 > SMA50 487), RSI 45 not overbought.",
       "exit_rule": "Exit if SMA20 crosses back below SMA50, or RSI rises above 70 (overbought \u2014 consider booking profit).",
       "history": [
-        {
-          "date": "2026-04-01",
-          "close": 355.44,
-          "sma20": 376.93,
-          "sma50": 402.74
-        },
         {
           "date": "2026-04-02",
           "close": 357.38,
@@ -17486,26 +17480,26 @@
           "close": 514.25,
           "sma20": 516.94,
           "sma50": 485.41
+        },
+        {
+          "date": "2026-12-23",
+          "close": 510.6,
+          "sma20": 517.02,
+          "sma50": 486.8
         }
       ]
     },
     "ADANIPORTS.NS": {
-      "sma20": 1875.27,
-      "sma50": 1851.69,
-      "rsi14": 19.27,
-      "macd": -12.89,
-      "macd_signal": -1.18,
+      "sma20": 1870.15,
+      "sma50": 1852.95,
+      "rsi14": 11.78,
+      "macd": -14.0,
+      "macd_signal": -3.74,
       "signal": "Bullish",
       "action": "BUY",
-      "action_reason": "Uptrend (SMA20 1875 > SMA50 1852), RSI 19 not overbought.",
+      "action_reason": "Uptrend (SMA20 1870 > SMA50 1853), RSI 12 not overbought.",
       "exit_rule": "Exit if SMA20 crosses back below SMA50, or RSI rises above 70 (overbought \u2014 consider booking profit).",
       "history": [
-        {
-          "date": "2026-04-01",
-          "close": 1379.59,
-          "sma20": 1384.89,
-          "sma50": 1442.73
-        },
         {
           "date": "2026-04-02",
           "close": 1371.82,
@@ -18579,26 +18573,26 @@
           "close": 1817.9,
           "sma20": 1875.27,
           "sma50": 1851.69
+        },
+        {
+          "date": "2026-12-23",
+          "close": 1823.9,
+          "sma20": 1870.15,
+          "sma50": 1852.95
         }
       ]
     },
     "AXISBANK.NS": {
-      "sma20": 1422.28,
-      "sma50": 1338.32,
-      "rsi14": 46.72,
-      "macd": 19.83,
-      "macd_signal": 30.63,
+      "sma20": 1421.43,
+      "sma50": 1341.16,
+      "rsi14": 48.51,
+      "macd": 16.94,
+      "macd_signal": 27.89,
       "signal": "Bullish",
       "action": "BUY",
-      "action_reason": "Uptrend (SMA20 1422 > SMA50 1338), RSI 47 not overbought.",
+      "action_reason": "Uptrend (SMA20 1421 > SMA50 1341), RSI 49 not overbought.",
       "exit_rule": "Exit if SMA20 crosses back below SMA50, or RSI rises above 70 (overbought \u2014 consider booking profit).",
       "history": [
-        {
-          "date": "2026-04-01",
-          "close": 1192.18,
-          "sma20": 1245.59,
-          "sma50": 1303.08
-        },
         {
           "date": "2026-04-02",
           "close": 1196.98,
@@ -19672,26 +19666,26 @@
           "close": 1395.0,
           "sma20": 1422.28,
           "sma50": 1338.32
+        },
+        {
+          "date": "2026-12-23",
+          "close": 1401.1,
+          "sma20": 1421.43,
+          "sma50": 1341.16
         }
       ]
     },
     "HCLTECH.NS": {
-      "sma20": 1470.19,
-      "sma50": 1414.66,
-      "rsi14": 55.27,
-      "macd": 17.91,
-      "macd_signal": 29.09,
+      "sma20": 1472.44,
+      "sma50": 1419.04,
+      "rsi14": 55.08,
+      "macd": 13.03,
+      "macd_signal": 25.88,
       "signal": "Bullish",
       "action": "BUY",
-      "action_reason": "Uptrend (SMA20 1470 > SMA50 1415), RSI 55 not overbought.",
+      "action_reason": "Uptrend (SMA20 1472 > SMA50 1419), RSI 55 not overbought.",
       "exit_rule": "Exit if SMA20 crosses back below SMA50, or RSI rises above 70 (overbought \u2014 consider booking profit).",
       "history": [
-        {
-          "date": "2026-04-01",
-          "close": 1303.92,
-          "sma20": 1300.92,
-          "sma50": 1427.68
-        },
         {
           "date": "2026-04-02",
           "close": 1349.94,
@@ -20765,26 +20759,26 @@
           "close": 1443.1,
           "sma20": 1470.19,
           "sma50": 1414.66
+        },
+        {
+          "date": "2026-12-23",
+          "close": 1425.0,
+          "sma20": 1472.44,
+          "sma50": 1419.04
         }
       ]
     },
     "ITC.NS": {
-      "sma20": 303.43,
-      "sma50": 285.87,
-      "rsi14": 47.84,
-      "macd": 3.72,
-      "macd_signal": 5.03,
+      "sma20": 303.16,
+      "sma50": 286.63,
+      "rsi14": 57.1,
+      "macd": 3.61,
+      "macd_signal": 4.75,
       "signal": "Bullish",
       "action": "BUY",
-      "action_reason": "Uptrend (SMA20 303 > SMA50 286), RSI 48 not overbought.",
+      "action_reason": "Uptrend (SMA20 303 > SMA50 287), RSI 57 not overbought.",
       "exit_rule": "Exit if SMA20 crosses back below SMA50, or RSI rises above 70 (overbought \u2014 consider booking profit).",
       "history": [
-        {
-          "date": "2026-04-01",
-          "close": 283.96,
-          "sma20": 294.2,
-          "sma50": 303.94
-        },
         {
           "date": "2026-04-02",
           "close": 285.08,
@@ -21858,6 +21852,12 @@
           "close": 301.9,
           "sma20": 303.43,
           "sma50": 285.87
+        },
+        {
+          "date": "2026-12-23",
+          "close": 303.9,
+          "sma20": 303.16,
+          "sma50": 286.63
         }
       ]
     }

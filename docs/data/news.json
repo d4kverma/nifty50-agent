@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-22T17:29:51+00:00",
+  "updated": "2026-12-23T17:10:35+00:00",
   "news": {
     "RELIANCE.NS": [
       {
@@ -163,6 +163,12 @@
     ],
     "TCS.NS": [
       {
+        "title": "3 Indian IT Stocks Holding Up Better Against New US Tariffs",
+        "publisher": "Simply Wall St.",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/3-indian-stocks-holding-better-200941746.html",
+        "published": "2026-12-22T20:09:41Z"
+      },
+      {
         "title": "Indian IT Stocks Gaining Attention as AI Trade Crowding Starts to Crack",
         "publisher": "Simply Wall St.",
         "url": "https://finance.yahoo.com/technology/ai/articles/indian-stocks-gaining-attention-ai-020656534.html",
@@ -185,12 +191,6 @@
         "publisher": "Offshore Technology",
         "url": "https://finance.yahoo.com/news/pilot-fleet-automa-2026-scaling-163907912.html",
         "published": "2026-10-20T16:39:07Z"
-      },
-      {
-        "title": "Satya Nadella went from H-1B worker to Microsoft CEO. The Trump administration just shut that path for his employees",
-        "publisher": "Fortune",
-        "url": "https://finance.yahoo.com/technology/articles/satya-nadella-went-h-1b-193752422.html",
-        "published": "2026-10-12T19:37:52Z"
       }
     ],
     "BAJFINANCE.NS": [
@@ -213,16 +213,16 @@
         "published": "2026-11-17T09:04:24Z"
       },
       {
+        "title": "Jefferies sees brighter India outlook as credit, capital flows ramp up; removes HDFC Bank in portfolio revamp",
+        "publisher": "Reuters",
+        "url": "https://finance.yahoo.com/news/jefferies-sees-brighter-india-outlook-065314636.html",
+        "published": "2026-08-07T06:53:14Z"
+      },
+      {
         "title": "Bajaj Finserv Ltd (BOM:532978) (Q1 2027) Earnings Call Highlights: Strong Growth Amid Insurance ...",
         "publisher": "GuruFocus.com",
         "url": "https://finance.yahoo.com/markets/stocks/articles/bajaj-finserv-ltd-bom-532978-190139205.html",
         "published": "2026-07-31T19:01:39Z"
-      },
-      {
-        "title": "India's Bajaj Finance hits record high on strong loan growth, asset quality",
-        "publisher": "Reuters",
-        "url": "https://finance.yahoo.com/news/indias-bajaj-finance-record-high-043826183.html",
-        "published": "2026-07-31T10:15:48Z"
       }
     ],
     "LT.NS": [
@@ -291,6 +291,12 @@
     ],
     "INFY.NS": [
       {
+        "title": "3 Indian IT Stocks Holding Up Better Against New US Tariffs",
+        "publisher": "Simply Wall St.",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/3-indian-stocks-holding-better-200941746.html",
+        "published": "2026-12-22T20:09:41Z"
+      },
+      {
         "title": "Indian IT Stocks Gaining Attention as AI Trade Crowding Starts to Crack",
         "publisher": "Simply Wall St.",
         "url": "https://finance.yahoo.com/technology/ai/articles/indian-stocks-gaining-attention-ai-020656534.html",
@@ -313,12 +319,6 @@
         "publisher": "InvestorsHub",
         "url": "https://finance.yahoo.com/technology/ai/articles/infosys-titan-group-sign-long-120050522.html",
         "published": "2026-12-08T12:00:50Z"
-      },
-      {
-        "title": "Asian Equities Traded in the US as American Depositary Receipts Decline in Monday Trading",
-        "publisher": "MT Newswires",
-        "url": "https://finance.yahoo.com/markets/world-indices/articles/asian-equities-traded-us-american-154038395.html",
-        "published": "2026-12-07T15:40:38Z"
       }
     ],
     "SUNPHARMA.NS": [
@@ -573,6 +573,12 @@
     ],
     "HCLTECH.NS": [
       {
+        "title": "3 Indian IT Stocks Holding Up Better Against New US Tariffs",
+        "publisher": "Simply Wall St.",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/3-indian-stocks-holding-better-200941746.html",
+        "published": "2026-12-22T20:09:41Z"
+      },
+      {
         "title": "Indian IT Stocks Gaining Attention as AI Trade Crowding Starts to Crack",
         "publisher": "Simply Wall St.",
         "url": "https://finance.yahoo.com/technology/ai/articles/indian-stocks-gaining-attention-ai-020656534.html",
@@ -595,12 +601,6 @@
         "publisher": "Just Auto",
         "url": "https://finance.yahoo.com/news/hcltech-introduces-nvidia-based-automotive-131217840.html",
         "published": "2026-10-22T13:12:17Z"
-      },
-      {
-        "title": "HCLTech and Anthropic Partner on \u2018Governed Agentic AI.\u2019 The Labor It Automates Is the Work HCLTech Used to Sell.",
-        "publisher": "Forkast News",
-        "url": "https://finance.yahoo.com/technology/ai/articles/hcltech-anthropic-partner-governed-agentic-102955578.html",
-        "published": "2026-10-13T10:29:55Z"
       }
     ],
     "ITC.NS": []
