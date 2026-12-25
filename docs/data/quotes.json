@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-24T17:10:17+00:00",
+  "updated": "2026-12-25T17:11:04+00:00",
   "quotes": {
     "RELIANCE.NS": {
       "name": "Reliance Industries",
@@ -9,7 +9,7 @@
       "pct_change": -0.5,
       "day_high": 1235.6,
       "day_low": 1223.0,
-      "volume": 9095754,
+      "volume": 8846107,
       "date": "2026-12-24"
     },
     "BHARTIARTL.NS": {
@@ -20,7 +20,7 @@
       "pct_change": -2.51,
       "day_high": 1985.0,
       "day_low": 1930.6,
-      "volume": 6686330,
+      "volume": 6523761,
       "date": "2026-12-24"
     },
     "HDFCBANK.NS": {
@@ -31,7 +31,7 @@
       "pct_change": -0.6,
       "day_high": 865.0,
       "day_low": 854.0,
-      "volume": 16027034,
+      "volume": 15537659,
       "date": "2026-12-24"
     },
     "ICICIBANK.NS": {
@@ -42,7 +42,7 @@
       "pct_change": -0.13,
       "day_high": 1639.3,
       "day_low": 1622.5,
-      "volume": 8214119,
+      "volume": 8030941,
       "date": "2026-12-24"
     },
     "SBIN.NS": {
@@ -53,7 +53,7 @@
       "pct_change": 0.02,
       "day_high": 1096.0,
       "day_low": 1085.3,
-      "volume": 6344698,
+      "volume": 6214124,
       "date": "2026-12-24"
     },
     "TCS.NS": {
@@ -64,7 +64,7 @@
       "pct_change": -1.0,
       "day_high": 2509.6,
       "day_low": 2456.9,
-      "volume": 2066077,
+      "volume": 2006973,
       "date": "2026-12-24"
     },
     "BAJFINANCE.NS": {
@@ -75,7 +75,7 @@
       "pct_change": -1.1,
       "day_high": 1085.9,
       "day_low": 1068.4,
-      "volume": 3315962,
+      "volume": 3203131,
       "date": "2026-12-24"
     },
     "LT.NS": {
@@ -86,7 +86,7 @@
       "pct_change": -1.53,
       "day_high": 4285.8,
       "day_low": 4207.5,
-      "volume": 1031417,
+      "volume": 1007074,
       "date": "2026-12-24"
     },
     "HINDUNILVR.NS": {
@@ -97,7 +97,7 @@
       "pct_change": -2.92,
       "day_high": 2180.0,
       "day_low": 2115.6,
-      "volume": 1109447,
+      "volume": 1073395,
       "date": "2026-12-24"
     },
     "INFY.NS": {
@@ -108,7 +108,7 @@
       "pct_change": -2.03,
       "day_high": 1109.5,
       "day_low": 1079.0,
-      "volume": 6216949,
+      "volume": 6044106,
       "date": "2026-12-24"
     },
     "SUNPHARMA.NS": {
@@ -119,7 +119,7 @@
       "pct_change": -1.09,
       "day_high": 2160.7,
       "day_low": 2130.5,
-      "volume": 1196415,
+      "volume": 1163659,
       "date": "2026-12-24"
     },
     "MARUTI.NS": {
@@ -130,7 +130,7 @@
       "pct_change": -1.63,
       "day_high": 13490.0,
       "day_low": 13190.0,
-      "volume": 262422,
+      "volume": 256444,
       "date": "2026-12-24"
     },
     "TITAN.NS": {
@@ -141,7 +141,7 @@
       "pct_change": -1.42,
       "day_high": 4868.8,
       "day_low": 4776.0,
-      "volume": 362271,
+      "volume": 348935,
       "date": "2026-12-24"
     },
     "M&M.NS": {
@@ -152,7 +152,7 @@
       "pct_change": -1.79,
       "day_high": 3510.3,
       "day_low": 3434.0,
-      "volume": 1617342,
+      "volume": 1581139,
       "date": "2026-12-24"
     },
     "ADANIENT.NS": {
@@ -163,7 +163,7 @@
       "pct_change": 1.19,
       "day_high": 2322.5,
       "day_low": 2249.0,
-      "volume": 2808062,
+      "volume": 2805688,
       "date": "2026-12-24"
     },
     "KOTAKBANK.NS": {
@@ -174,7 +174,7 @@
       "pct_change": -0.12,
       "day_high": 515.7,
       "day_low": 507.2,
-      "volume": 8724379,
+      "volume": 8475761,
       "date": "2026-12-24"
     },
     "ADANIPORTS.NS": {
@@ -185,7 +185,7 @@
       "pct_change": -1.46,
       "day_high": 1834.4,
       "day_low": 1782.4,
-      "volume": 2317490,
+      "volume": 2273381,
       "date": "2026-12-24"
     },
     "AXISBANK.NS": {
@@ -196,7 +196,7 @@
       "pct_change": -0.56,
       "day_high": 1403.8,
       "day_low": 1389.5,
-      "volume": 4426928,
+      "volume": 4304562,
       "date": "2026-12-24"
     },
     "HCLTECH.NS": {
@@ -207,7 +207,7 @@
       "pct_change": -2.18,
       "day_high": 1430.6,
       "day_low": 1385.8,
-      "volume": 1574716,
+      "volume": 1514113,
       "date": "2026-12-24"
     },
     "ITC.NS": {
@@ -218,7 +218,7 @@
       "pct_change": -2.44,
       "day_high": 304.3,
       "day_low": 295.45,
-      "volume": 13337358,
+      "volume": 13117553,
       "date": "2026-12-24"
     }
   }
