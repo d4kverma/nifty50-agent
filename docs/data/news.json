@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-25T17:11:30+00:00",
+  "updated": "2026-12-28T20:44:01+00:00",
   "news": {
     "RELIANCE.NS": [
       {
@@ -131,6 +131,18 @@
     ],
     "SBIN.NS": [
       {
+        "title": "India's banks turn to the bond market as deposits drain away - IntelliNews Lambda",
+        "publisher": "IntelliNews",
+        "url": "https://finance.yahoo.com/economy/policy/articles/indias-banks-turn-bond-market-035117985.html",
+        "published": "2026-12-28T03:51:17Z"
+      },
+      {
+        "title": "SBI\u2019s yen stablecoin has \u00a532.5 billion and one exchange. On January 6 it reaches Ethereum",
+        "publisher": "Coinspeaker",
+        "url": "https://finance.yahoo.com/markets/crypto/articles/sbi-yen-stablecoin-32-5-215924106.html",
+        "published": "2026-12-26T21:59:24Z"
+      },
+      {
         "title": "Indian government to table bank governance reforms",
         "publisher": "Retail Banker International",
         "url": "https://finance.yahoo.com/news/indian-government-table-bank-governance-122819409.html",
@@ -147,18 +159,6 @@
         "publisher": "Unchained",
         "url": "https://finance.yahoo.com/markets/crypto/articles/south-korea-k-bank-taps-113000407.html",
         "published": "2026-12-14T11:30:00Z"
-      },
-      {
-        "title": "What SBI Card Holders Got Wrong Before The Slide",
-        "publisher": "Simply Wall St.",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/sbi-card-holders-got-wrong-070908260.html",
-        "published": "2026-12-12T07:09:08Z"
-      },
-      {
-        "title": "Ripple Partner SBI Is Down $111 Million on an XRP Stock. What Went Wrong?",
-        "publisher": "24/7 Wall St.",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/ripple-partner-sbi-down-111-154702943.html",
-        "published": "2026-12-11T15:47:02Z"
       }
     ],
     "TCS.NS": [
@@ -477,6 +477,12 @@
     ],
     "KOTAKBANK.NS": [
       {
+        "title": "Kotak wealth arm bets on India\u2019s family succession demand \u2013 report",
+        "publisher": "Private Banker International",
+        "url": "https://finance.yahoo.com/news/kotak-wealth-arm-bets-india-104404767.html",
+        "published": "2026-12-28T10:44:04Z"
+      },
+      {
         "title": "Kotak Mahindra Bank restores digital services after cloud security alert",
         "publisher": "Retail Banker International",
         "url": "https://finance.yahoo.com/news/kotak-mahindra-bank-restores-digital-110052775.html",
@@ -499,15 +505,15 @@
         "publisher": "Simply Wall St.",
         "url": "https://finance.yahoo.com/markets/stocks/articles/deutsche-bank-xtra-dbk-reasonable-062032529.html",
         "published": "2026-11-05T06:20:32Z"
-      },
-      {
-        "title": "CCI approves Kotak\u2019s purchase of Deutsche Bank\u2019s India retail operations",
-        "publisher": "Retail Banker International",
-        "url": "https://finance.yahoo.com/news/cci-approves-kotak-purchase-deutsche-114639423.html",
-        "published": "2026-11-04T11:46:39Z"
       }
     ],
     "ADANIPORTS.NS": [
+      {
+        "title": "3 India Logistics Stocks Riding The Trade Deal Shift",
+        "publisher": "Simply Wall St.",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/3-india-logistics-stocks-riding-140743716.html",
+        "published": "2026-12-28T14:07:43Z"
+      },
       {
         "title": "Adani Ports Stock And 2 Trade Picks For The Canada India Shipping Shift",
         "publisher": "Simply Wall St.",
@@ -531,12 +537,6 @@
         "publisher": "Simply Wall St.",
         "url": "https://finance.yahoo.com/markets/stocks/articles/india-infrastructure-stocks-riding-supply-080913183.html",
         "published": "2026-10-25T08:09:13Z"
-      },
-      {
-        "title": "3 India Logistics Stocks Riding The Shift From Road To Rail",
-        "publisher": "Simply Wall St.",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/3-india-logistics-stocks-riding-031054748.html",
-        "published": "2026-10-04T03:10:54Z"
       }
     ],
     "AXISBANK.NS": [
