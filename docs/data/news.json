@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-29T17:52:59+00:00",
+  "updated": "2026-12-30T20:27:17+00:00",
   "news": {
     "RELIANCE.NS": [
       {
@@ -67,6 +67,18 @@
     ],
     "HDFCBANK.NS": [
       {
+        "title": "Asian Equities Traded in the US as American Depositary Receipts Edge Higher in Wednesday Trading",
+        "publisher": "MT Newswires",
+        "url": "https://finance.yahoo.com/markets/world-indices/articles/asian-equities-traded-us-american-155403147.html",
+        "published": "2026-12-30T15:54:03Z"
+      },
+      {
+        "title": "3 Indian Bank Stocks Built To Handle Rising Cyber Costs",
+        "publisher": "Simply Wall St.",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/3-indian-bank-stocks-built-051028445.html",
+        "published": "2026-12-30T05:10:28Z"
+      },
+      {
         "title": "Asian Equities Traded in the US as American Depositary Receipts Edge Lower in Friday Trading",
         "publisher": "MT Newswires",
         "url": "https://finance.yahoo.com/markets/world-indices/articles/asian-equities-traded-us-american-154108043.html",
@@ -83,21 +95,15 @@
         "publisher": "MT Newswires",
         "url": "https://finance.yahoo.com/markets/world-indices/articles/asian-equities-traded-us-american-153927373.html",
         "published": "2026-12-11T15:39:27Z"
-      },
-      {
-        "title": "HDFC Bank (HDB) Just Flashed Golden Cross Signal: Do You Buy?",
-        "publisher": "Zacks",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/hdfc-bank-hdb-just-flashed-135501958.html",
-        "published": "2026-12-10T13:55:01Z"
-      },
-      {
-        "title": "HDFC Bank Limited (HDB) Faces Margin and Leadership Challenges: Can India\u2019s Banking Giant Regain Investor Confidence?",
-        "publisher": "Insider Monkey",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/hdfc-bank-limited-hdb-faces-151756723.html",
-        "published": "2026-12-07T15:17:56Z"
       }
     ],
     "ICICIBANK.NS": [
+      {
+        "title": "3 Indian Bank Stocks Built To Handle Rising Cyber Costs",
+        "publisher": "Simply Wall St.",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/3-indian-bank-stocks-built-051028445.html",
+        "published": "2026-12-30T05:10:28Z"
+      },
       {
         "title": "Why Oil Prices Could Remain Stubbornly High in 2027",
         "publisher": "Oilprice.com",
@@ -121,15 +127,15 @@
         "publisher": "MT Newswires",
         "url": "https://finance.yahoo.com/markets/world-indices/articles/asian-equities-traded-us-american-154246654.html",
         "published": "2026-12-08T15:42:46Z"
-      },
-      {
-        "title": "The Zacks Analyst Blog Highlights ICICI Bank, ParkerHannifin and Quanta Services",
-        "publisher": "Zacks",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/zacks-analyst-blog-highlights-icici-140000928.html",
-        "published": "2026-12-08T14:00:00Z"
       }
     ],
     "SBIN.NS": [
+      {
+        "title": "3 Indian Bank Stocks Built To Handle Rising Cyber Costs",
+        "publisher": "Simply Wall St.",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/3-indian-bank-stocks-built-051028445.html",
+        "published": "2026-12-30T05:10:28Z"
+      },
       {
         "title": "India's banks turn to the bond market as deposits drain away - IntelliNews Lambda",
         "publisher": "IntelliNews",
@@ -153,12 +159,6 @@
         "publisher": "Investment Monitor",
         "url": "https://finance.yahoo.com/economy/policy/articles/india-plans-widen-foreign-investment-125907355.html",
         "published": "2026-12-18T12:59:07Z"
-      },
-      {
-        "title": "South Korea\u2019s K Bank Taps Japan\u2019s SBI for Yen Stablecoin Transfer Tests",
-        "publisher": "Unchained",
-        "url": "https://finance.yahoo.com/markets/crypto/articles/south-korea-k-bank-taps-113000407.html",
-        "published": "2026-12-14T11:30:00Z"
       }
     ],
     "TCS.NS": [
@@ -213,16 +213,16 @@
         "published": "2026-11-17T09:04:24Z"
       },
       {
-        "title": "Jefferies sees brighter India outlook as credit, capital flows ramp up; removes HDFC Bank in portfolio revamp",
-        "publisher": "Reuters",
-        "url": "https://finance.yahoo.com/news/jefferies-sees-brighter-india-outlook-065314636.html",
-        "published": "2026-08-07T06:53:14Z"
-      },
-      {
         "title": "Bajaj Finserv Ltd (BOM:532978) (Q1 2027) Earnings Call Highlights: Strong Growth Amid Insurance ...",
         "publisher": "GuruFocus.com",
         "url": "https://finance.yahoo.com/markets/stocks/articles/bajaj-finserv-ltd-bom-532978-190139205.html",
         "published": "2026-07-31T19:01:39Z"
+      },
+      {
+        "title": "India's Bajaj Finance hits record high on strong loan growth, asset quality",
+        "publisher": "Reuters",
+        "url": "https://finance.yahoo.com/news/indias-bajaj-finance-record-high-043826183.html",
+        "published": "2026-07-31T10:15:48Z"
       }
     ],
     "LT.NS": [
