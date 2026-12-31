@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-30T20:27:17+00:00",
+  "updated": "2026-12-31T17:48:48+00:00",
   "news": {
     "RELIANCE.NS": [
       {
@@ -67,6 +67,12 @@
     ],
     "HDFCBANK.NS": [
       {
+        "title": "Asian Equities Traded in the US as American Depositary Receipts Edge Lower in Thursday Trading",
+        "publisher": "MT Newswires",
+        "url": "https://finance.yahoo.com/markets/world-indices/articles/asian-equities-traded-us-american-154945680.html",
+        "published": "2026-12-31T15:49:45Z"
+      },
+      {
         "title": "Asian Equities Traded in the US as American Depositary Receipts Edge Higher in Wednesday Trading",
         "publisher": "MT Newswires",
         "url": "https://finance.yahoo.com/markets/world-indices/articles/asian-equities-traded-us-american-155403147.html",
@@ -89,12 +95,6 @@
         "publisher": "MT Newswires",
         "url": "https://finance.yahoo.com/markets/world-indices/articles/asian-equities-traded-us-american-154839650.html",
         "published": "2026-12-15T15:48:39Z"
-      },
-      {
-        "title": "Asian Equities Traded in the US as American Depositary Receipts Rise in Friday Trading",
-        "publisher": "MT Newswires",
-        "url": "https://finance.yahoo.com/markets/world-indices/articles/asian-equities-traded-us-american-153927373.html",
-        "published": "2026-12-11T15:39:27Z"
       }
     ],
     "ICICIBANK.NS": [
@@ -213,16 +213,16 @@
         "published": "2026-11-17T09:04:24Z"
       },
       {
+        "title": "Jefferies sees brighter India outlook as credit, capital flows ramp up; removes HDFC Bank in portfolio revamp",
+        "publisher": "Reuters",
+        "url": "https://finance.yahoo.com/news/jefferies-sees-brighter-india-outlook-065314636.html",
+        "published": "2026-08-07T06:53:14Z"
+      },
+      {
         "title": "Bajaj Finserv Ltd (BOM:532978) (Q1 2027) Earnings Call Highlights: Strong Growth Amid Insurance ...",
         "publisher": "GuruFocus.com",
         "url": "https://finance.yahoo.com/markets/stocks/articles/bajaj-finserv-ltd-bom-532978-190139205.html",
         "published": "2026-07-31T19:01:39Z"
-      },
-      {
-        "title": "India's Bajaj Finance hits record high on strong loan growth, asset quality",
-        "publisher": "Reuters",
-        "url": "https://finance.yahoo.com/news/indias-bajaj-finance-record-high-043826183.html",
-        "published": "2026-07-31T10:15:48Z"
       }
     ],
     "LT.NS": [
@@ -291,6 +291,12 @@
     ],
     "INFY.NS": [
       {
+        "title": "A White House Memo Targets Jobs Sent Overseas. 7% Of Accenture's Sales Could Be At Risk",
+        "publisher": "Trefis",
+        "url": "https://finance.yahoo.com/economy/policy/articles/white-house-memo-targets-jobs-121526815.html",
+        "published": "2026-12-31T12:15:26Z"
+      },
+      {
         "title": "ServiceNow vs. Palantir: Which AI Software Stock Is a Better Investment for 2027?",
         "publisher": "Motley Fool",
         "url": "https://finance.yahoo.com/technology/ai/articles/servicenow-vs-palantir-ai-software-162808659.html",
@@ -313,12 +319,6 @@
         "publisher": "MT Newswires",
         "url": "https://finance.yahoo.com/markets/world-indices/articles/asian-equities-traded-us-american-153840509.html",
         "published": "2026-12-09T15:38:40Z"
-      },
-      {
-        "title": "Asian Equities Traded in the US as American Depositary Receipts Edge Lower in Tuesday Trading",
-        "publisher": "MT Newswires",
-        "url": "https://finance.yahoo.com/markets/world-indices/articles/asian-equities-traded-us-american-154246654.html",
-        "published": "2026-12-08T15:42:46Z"
       }
     ],
     "SUNPHARMA.NS": [
